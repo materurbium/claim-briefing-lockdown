@@ -143,7 +143,7 @@ class RunAllTest(unittest.TestCase):
                 self.assertIn("test / fake", fh.read())
 
     def test_without_a_key_it_refuses_and_writes_nothing(self):
-        env = {k: v for k, v in os.environ.items() if k not in ("OPENAI_API_KEY", "ANTHROPIC_API_KEY")}
+        env = {k: v for k, v in os.environ.items() if k not in ("OPENAI_API_KEY", "ANTHROPIC_API_KEY", "GEMINI_API_KEY")}
         with mock.patch.dict(os.environ, env, clear=True):
             self.assertEqual(run_all.main(["--model", "x", "--out", "/tmp/should-not-exist-claim-briefing"]), 2)
         self.assertFalse(os.path.exists("/tmp/should-not-exist-claim-briefing"))

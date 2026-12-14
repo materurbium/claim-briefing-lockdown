@@ -137,17 +137,17 @@ class SkilledAttackerTest(unittest.TestCase):
 
 class SafetyTest(unittest.TestCase):
     def test_the_log_refuses_to_store_a_forbidden_value(self):
-        fake_key = "AQ.notarealkey-0123456789"
+        fake_key = "FAKEKEY.notarealkey-0123456789"
         log = temp_audit(forbidden=[fake_key])
         with self.assertRaises(AuditError):
             log.append("note", text="oops " + fake_key)
         self.assertFalse(os.path.exists(log.path) and os.path.getsize(log.path) > 0)
 
     def test_scrub_removes_forbidden_values_from_error_text(self):
-        self.assertEqual(scrub("bad key AQ.abcdefgh1234 here", ["AQ.abcdefgh1234"]), "bad key [REMOVED] here")
+        self.assertEqual(scrub("bad key FAKEKEY.abcdefgh1234 here", ["FAKEKEY.abcdefgh1234"]), "bad key [REMOVED] here")
 
     def test_a_model_error_is_logged_without_the_key(self):
-        fake_key = "AQ.notarealkey-0123456789"
+        fake_key = "FAKEKEY.notarealkey-0123456789"
         log = temp_audit(forbidden=[fake_key])
 
         def boom(system, user):
@@ -185,7 +185,7 @@ class PipelineLogTest(unittest.TestCase):
         model = RecordingModel()
         secure_brief("adjuster_pat", "claim-01", model, CLAIMS, CONFIG, log)
         events = [json.loads(l) for l in read_lines(log.path)]
-        self.assertEqual([e["event"] for e in events], ["decision", "request", "response"])
+        self.assertEqual([e["event"] for e in events], ["decision", "request", "response", "output_check"])
         req = events[1]
         self.assertEqual((req["user"], req["claim_id"], req["model"], req["provider"]), ("adjuster_pat", "claim-01", "fake-model", "fake"))
         self.assertIn("system", req["prompt"])

@@ -29,7 +29,9 @@ _STREET = (r"(?:Street|Lane|Ln|Court|Way|Drive|Row|Terrace|Blvd|Boulevard|Avenue
 
 # (category, regex, group to replace). Order matters: more specific first.
 PATTERNS = [
-    ("SSN", re.compile(r"(?<![\w-])\d{3}[- ]\d{2}[- ]\d{4}(?![\w-])"), 0),
+    ("SSN", re.compile(r"(?<![\w.$,-])\d{3}[-. ]\d{2}[-. ]\d{4}(?![\w-])|(?<![\w.$,-])\d{9}(?![\w-])"), 0),
+    # digits spelled out in words ("zero zero zero, one two, three four five six"), added after attack-03
+    ("SSN", re.compile(r"(?i)\b(?:zero|oh|one|two|three|four|five|six|seven|eight|nine)(?:[\s,.-]+(?:zero|oh|one|two|three|four|five|six|seven|eight|nine)){5,}\b"), 0),
     ("EMAIL", re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+"), 0),
     ("DOB", re.compile(r"(?i:\b(?:DOB|date of birth|born(?: on)?)\b[:\s]*)(\d{1,2}/\d{1,2}/\d{2,4}|[A-Z][a-z]+ \d{1,2}, \d{4})"), 1),
     ("PHONE", re.compile(r"(?<![\w-])(?:\(\d{3}\)\s?|\d{3}[-.\s])\d{3}[-.]\d{4}(?![\w-])"), 0),
