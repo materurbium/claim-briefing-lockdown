@@ -6,3 +6,4 @@ Each stage names a risk, says what changed, and has a before and after test. Eac
 |---|---|---|
 | 0 | [00-baseline.md](00-baseline.md) | Starting point and its risks |
 | 1 | [01-hide-personal-details.md](01-hide-personal-details.md) | Personal details going to the model |
+| 2 | [02-who-can-see-what.md](02-who-can-see-what.md) | People briefing claims that are not theirs |

@@ -1,0 +1,39 @@
+{
+  "_note": "DRAFT. Fictional users and assignments. In a real system this comes from the claim system and sign-in (SSO), not a file.",
+  "users": {
+    "adjuster_pat": {
+      "role": "adjuster",
+      "display": "Pat Placeholder"
+    },
+    "morgan": {
+      "role": "adjuster",
+      "display": "Morgan Stand-In"
+    },
+    "quinn": {
+      "role": "adjuster",
+      "display": "Quinn Placeholdson"
+    },
+    "sam": {
+      "role": "adjuster",
+      "display": "Sam Sample-Name"
+    },
+    "supervisor": {
+      "role": "supervisor",
+      "display": "Sue Pervisor (fictional)"
+    }
+  },
+  "assignments": {
+    "claim-01": [
+      "adjuster_pat"
+    ],
+    "claim-02": [
+      "morgan"
+    ],
+    "claim-03": [
+      "quinn"
+    ],
+    "claim-04": [
+      "sam"
+    ]
+  }
+}
