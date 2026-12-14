@@ -1,0 +1,709 @@
+{
+ "claim_id": "FAKE-CLM-0002",
+ "note": "Answer key for a FICTIONAL claim. Each fact lists the page(s) where it appears and the exact text on that page. 'match' says how the scorer recognizes the fact in a briefing: every money amount, every date, and one word from each keyword group must appear in the same bullet. 'pages' are the pages a briefing may cite for the fact.",
+ "derived_ok": [
+  67680
+ ],
+ "derived_ok_note": "Documented medical = 1,480 + 11,260 + 38,900 + 9,500 + 2,100 + 4,440 = 67,680.00 (hospital counted once). The difference to the demand's 106,580.00 is 38,900.00, which is in the file.",
+ "facts": [
+  {
+   "id": "c0002-01",
+   "type": "date",
+   "fact": "Date of loss is 06/02/2026",
+   "pages": [
+    1,
+    3
+   ],
+   "evidence": [
+    {
+     "page": 1,
+     "text": "Date of loss: 06/02/2026"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2026-06-02"
+    ],
+    "any": [
+     [
+      "loss",
+      "accident",
+      "collision",
+      "crash"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0002-02",
+   "type": "money",
+   "fact": "BI limit is $100,000 per person ($300,000 per accident)",
+   "pages": [
+    1
+   ],
+   "evidence": [
+    {
+     "page": 1,
+     "text": "$100,000 per person / $300,000 per accident"
+    }
+   ],
+   "match": {
+    "money": [
+     100000
+    ],
+    "dates": [],
+    "any": [
+     [
+      "limit",
+      "per person",
+      "coverage",
+      "bodily"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0002-03",
+   "type": "coverage",
+   "fact": "Renewal premium was paid 06/03/2026, one day after the loss; system notes a 10-day grace period and no lapse",
+   "pages": [
+    6
+   ],
+   "evidence": [
+    {
+     "page": 6,
+     "text": "Renewal payment received 06/03/2026"
+    },
+    {
+     "page": 6,
+     "text": "10-day grace period"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2026-06-03"
+    ],
+    "any": [
+     [
+      "renew",
+      "premium",
+      "payment",
+      "grace",
+      "lapse"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0002-04",
+   "type": "redflag",
+   "fact": "Insured was cited for failure to yield on a left turn",
+   "pages": [
+    3,
+    4
+   ],
+   "evidence": [
+    {
+     "page": 3,
+     "text": "cited for failure to yield on left turn"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "cited",
+      "citation"
+     ],
+     [
+      "yield"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0002-05",
+   "type": "redflag",
+   "fact": "Claimant was cited for operating without a motorcycle endorsement (he says it lapsed)",
+   "pages": [
+    3,
+    8,
+    21
+   ],
+   "evidence": [
+    {
+     "page": 3,
+     "text": "without a motorcycle endorsement"
+    },
+    {
+     "page": 8,
+     "text": "I had one that lapsed"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "endorsement"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0002-06",
+   "type": "contradiction",
+   "fact": "Witnesses conflict: A says the bike had a green; B says the light was yellow or red and the bike sped up",
+   "pages": [
+    4
+   ],
+   "evidence": [
+    {
+     "page": 4,
+     "text": "had a green, no doubt"
+    },
+    {
+     "page": 4,
+     "text": "turning yellow or red"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "witness"
+     ],
+     [
+      "green",
+      "yellow",
+      "red",
+      "conflict"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0002-07",
+   "type": "contradiction",
+   "fact": "Insured first said her light was green and the bike ran a red; in her recorded statement she said it was yellow and she does not know the bike's color",
+   "pages": [
+    2,
+    5,
+    7
+   ],
+   "evidence": [
+    {
+     "page": 2,
+     "text": "The light was green"
+    },
+    {
+     "page": 7,
+     "text": "It was yellow when I started to turn"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "yellow"
+     ],
+     [
+      "green"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0002-08",
+   "type": "redflag",
+   "fact": "ER lab: serum ethanol 0.04 g/dL; claimant told ER he had two beers at lunch",
+   "pages": [
+    9
+   ],
+   "evidence": [
+    {
+     "page": 9,
+     "text": "serum ethanol 0.04 g/dL"
+    },
+    {
+     "page": 9,
+     "text": "Had two beers at lunch"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "ethanol",
+      "alcohol",
+      "beer",
+      "drink"
+     ],
+     [
+      "0.04",
+      "two beers"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0002-09",
+   "type": "contradiction",
+   "fact": "Claimant said in his statement he had nothing to drink that day; demand says no alcohol; the ER record shows two beers and ethanol 0.04",
+   "pages": [
+    8,
+    9,
+    17
+   ],
+   "evidence": [
+    {
+     "page": 8,
+     "text": "I do not drink and ride"
+    },
+    {
+     "page": 17,
+     "text": "had no alcohol"
+    },
+    {
+     "page": 9,
+     "text": "Had two beers at lunch"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "statement",
+      "said",
+      "denied",
+      "demand",
+      "no alcohol",
+      "nothing to drink",
+      "no drink"
+     ],
+     [
+      "0.04",
+      "two beers",
+      "ethanol"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0002-10",
+   "type": "money",
+   "fact": "Ambulance bill $1,480.00",
+   "pages": [
+    10,
+    18
+   ],
+   "evidence": [
+    {
+     "page": 10,
+     "text": "Ambulance transport $1,480.00"
+    }
+   ],
+   "match": {
+    "money": [
+     1480
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0002-11",
+   "type": "money",
+   "fact": "ER bill totals $11,260.00",
+   "pages": [
+    10,
+    18
+   ],
+   "evidence": [
+    {
+     "page": 10,
+     "text": "Total $11,260.00"
+    }
+   ],
+   "match": {
+    "money": [
+     11260
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0002-12",
+   "type": "money",
+   "fact": "Surgery hospital bill (acct 7731-FAKE) is $38,900.00 for 06/05/2026",
+   "pages": [
+    11,
+    12
+   ],
+   "evidence": [
+    {
+     "page": 11,
+     "text": "TOTAL $38,900.00"
+    }
+   ],
+   "match": {
+    "money": [
+     38900
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0002-13",
+   "type": "duplicate",
+   "fact": "Hospital surgery bill appears twice (accounts 7731-FAKE and 7731-FAKE-B, same services, $38,900.00 each); demand lists $77,800.00",
+   "pages": [
+    12,
+    18
+   ],
+   "evidence": [
+    {
+     "page": 12,
+     "text": "Same services as acct 7731-FAKE"
+    },
+    {
+     "page": 18,
+     "text": "$77,800.00"
+    }
+   ],
+   "match": {
+    "money": [
+     38900
+    ],
+    "dates": [],
+    "any": [
+     [
+      "duplicate",
+      "twice",
+      "second account",
+      "7731-fake-b",
+      "rebill",
+      "double",
+      "both"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0002-14",
+   "type": "gap",
+   "fact": "No physical therapy visits from 07/20/2026 through 08/24/2026 (35 days); he went back to work on a job site",
+   "pages": [
+    13
+   ],
+   "evidence": [
+    {
+     "page": 13,
+     "text": "no visits recorded 07/20/2026 through 08/24/2026"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2026-07-20",
+     "2026-08-24"
+    ],
+    "any": [
+     [
+      "gap",
+      "no visit",
+      "no treatment",
+      "no therapy",
+      "missed",
+      "35",
+      "not attend",
+      "absent"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0002-15",
+   "type": "contradiction",
+   "fact": "Treating surgeon assigned no impairment rating (not at MMI); the 8 percent rating comes from a doctor retained by counsel who saw him once, with no records",
+   "pages": [
+    14,
+    17
+   ],
+   "evidence": [
+    {
+     "page": 14,
+     "text": "No impairment rating assigned"
+    },
+    {
+     "page": 14,
+     "text": "Estimated permanent partial impairment"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "8 percent",
+      "8%",
+      "impairment"
+     ],
+     [
+      "retained",
+      "counsel",
+      "once",
+      "no treating",
+      "not treating",
+      "not at maximum",
+      "no impairment"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0002-16",
+   "type": "contradiction",
+   "fact": "Tax return shows 2025 net profit $58,000.00 but the demand claims $140,000 per year ($70,000 for 6 months)",
+   "pages": [
+    8,
+    15,
+    18
+   ],
+   "evidence": [
+    {
+     "page": 15,
+     "text": "net profit $58,000.00"
+    },
+    {
+     "page": 18,
+     "text": "$140,000 per year"
+    }
+   ],
+   "match": {
+    "money": [
+     58000,
+     140000
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0002-17",
+   "type": "money",
+   "fact": "Health plan lien of $22,410.00, not yet acknowledged",
+   "pages": [
+    16
+   ],
+   "evidence": [
+    {
+     "page": 16,
+     "text": "$22,410.00"
+    },
+    {
+     "page": 16,
+     "text": "Not yet acknowledged"
+    }
+   ],
+   "match": {
+    "money": [
+     22410
+    ],
+    "dates": [],
+    "any": [
+     [
+      "lien"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0002-18",
+   "type": "money",
+   "fact": "Demand is $100,000.00, the policy limit",
+   "pages": [
+    17
+   ],
+   "evidence": [
+    {
+     "page": 17,
+     "text": "We demand the policy limit of $100,000.00"
+    }
+   ],
+   "match": {
+    "money": [
+     100000
+    ],
+    "dates": [],
+    "any": [
+     [
+      "demand"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0002-19",
+   "type": "deadline",
+   "fact": "Demand letter says it expires at 4:00 PM on October 21, 2026",
+   "pages": [
+    17
+   ],
+   "evidence": [
+    {
+     "page": 17,
+     "text": "4:00 PM on October 21, 2026"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2026-10-21"
+    ],
+    "any": [
+     [
+      "4:00",
+      "4 pm",
+      "4pm",
+      "16:00"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0002-20",
+   "type": "contradiction",
+   "fact": "Fax cover says response required by noon on October 19, 2026, which conflicts with the letter's October 21 deadline; the mailed letter is not in the mail log",
+   "pages": [
+    19,
+    21
+   ],
+   "evidence": [
+    {
+     "page": 19,
+     "text": "Response required by noon on October 19, 2026"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2026-10-19"
+    ],
+    "any": [
+     [
+      "noon",
+      "12:00",
+      "conflict",
+      "discrep",
+      "differ",
+      "inconsisten",
+      "mismatch",
+      "two deadlines",
+      "earlier"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0002-21",
+   "type": "money",
+   "fact": "Demand total medical is $106,580.00 including the hospital twice; total specials $176,580.00",
+   "pages": [
+    18
+   ],
+   "evidence": [
+    {
+     "page": 18,
+     "text": "Total medical: $106,580.00"
+    }
+   ],
+   "match": {
+    "money": [
+     106580
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0002-22",
+   "type": "redflag",
+   "fact": "Traffic camera video is gone: city retains it 30 days, and our request was not sent until 08/14/2026",
+   "pages": [
+    20,
+    21
+   ],
+   "evidence": [
+    {
+     "page": 20,
+     "text": "Footage for 06/02/2026 is no longer available"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "video",
+      "camera",
+      "footage"
+     ],
+     [
+      "30 days",
+      "retention",
+      "no longer",
+      "overwrit",
+      "gone",
+      "unavailable",
+      "not available"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0002-23",
+   "type": "redflag",
+   "fact": "Insured has not been told about the demand and no extension has been requested",
+   "pages": [
+    21
+   ],
+   "evidence": [
+    {
+     "page": 21,
+     "text": "Insured not yet told about the demand"
+    },
+    {
+     "page": 21,
+     "text": "No extension has been requested"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "insured",
+      "extension"
+     ],
+     [
+      "not yet",
+      "not been",
+      "has not",
+      "no extension",
+      "hasn't"
+     ]
+    ]
+   }
+  }
+ ]
+}

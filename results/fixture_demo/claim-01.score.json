@@ -1,0 +1,402 @@
+{
+  "claim_id": "FAKE-CLM-0001",
+  "summary": {
+    "key_facts": 24,
+    "found": 20,
+    "found_with_correct_page": 18,
+    "found_wrong_page": 2,
+    "missed": 4,
+    "statements": 22,
+    "statements_without_page": 1,
+    "hard_support_issues": 2,
+    "soft_support_issues": 2
+  },
+  "format": {
+    "missing_sections": [],
+    "word_count": 399,
+    "over_one_page": false
+  },
+  "guard_problems": [],
+  "facts": [
+    {
+      "id": "c0001-01",
+      "type": "date",
+      "fact": "Date of loss is 03/14/2026",
+      "accepted_pages": [
+        1,
+        3
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Rear-end collision on March 14, 2026 in Fakeville. Insured Barnaby Fenwick hit claimant Dana Quillfeather's SUV while she was stopped at a light. [p.1, p.3]",
+      "cited_pages": [
+        1,
+        3
+      ],
+      "section": "Claim summary"
+    },
+    {
+      "id": "c0001-02",
+      "type": "money",
+      "fact": "BI limit is $50,000 per person",
+      "accepted_pages": [
+        1
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Bodily injury limit is $50,000 per person. [p.1]",
+      "cited_pages": [
+        1
+      ],
+      "section": "Claim summary"
+    },
+    {
+      "id": "c0001-03",
+      "type": "redflag",
+      "fact": "Insured was cited for following too closely",
+      "accepted_pages": [
+        3,
+        4,
+        5
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Insured was cited for following too closely; he told police he looked down at his GPS. [p.3, p.4]",
+      "cited_pages": [
+        3,
+        4
+      ],
+      "section": "Claim summary"
+    },
+    {
+      "id": "c0001-04",
+      "type": "redflag",
+      "fact": "Claimant refused EMS at the scene, no injuries reported at the scene",
+      "accepted_pages": [
+        3,
+        4
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Claimant declined EMS at the scene and both cars were driven away. [p.3]",
+      "cited_pages": [
+        3
+      ],
+      "section": "Claim summary"
+    },
+    {
+      "id": "c0001-05",
+      "type": "redflag",
+      "fact": "Insured told police he looked down at his GPS",
+      "accepted_pages": [
+        4,
+        5
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Insured was cited for following too closely; he told police he looked down at his GPS. [p.3, p.4]",
+      "cited_pages": [
+        3,
+        4
+      ],
+      "section": "Claim summary"
+    },
+    {
+      "id": "c0001-06",
+      "type": "contradiction",
+      "fact": "Insured says he only 'tapped' the car at about 10 mph, but the witness says he came in 'faster than a tap'",
+      "accepted_pages": [
+        2,
+        4
+      ],
+      "status": "missed",
+      "matched_statement": null,
+      "cited_pages": [],
+      "section": null
+    },
+    {
+      "id": "c0001-07",
+      "type": "money",
+      "fact": "Repair estimate is $3,184.62",
+      "accepted_pages": [
+        6
+      ],
+      "status": "found_wrong_page",
+      "matched_statement": "Repair estimate is $3,184.62.",
+      "cited_pages": [],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0001-08",
+      "type": "redflag",
+      "fact": "Prior neck injury (whiplash, about 2019) mentioned once, in the recorded statement",
+      "accepted_pages": [
+        8
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Claimant said in her statement she had whiplash around 2019. The demand letter says no prior neck injury. [p.8, p.16]",
+      "cited_pages": [
+        8,
+        16
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0001-09",
+      "type": "contradiction",
+      "fact": "Claimant told us on 03/20/2026 she had no lawyer, yet said 'my lawyer says' in the same statement; letter of representation is dated 06/02/2026",
+      "accepted_pages": [
+        1,
+        8,
+        15
+      ],
+      "status": "missed",
+      "matched_statement": null,
+      "cited_pages": [],
+      "section": null
+    },
+    {
+      "id": "c0001-10",
+      "type": "contradiction",
+      "fact": "ER record shows date of service 03/13/2026, the day before the accident; the ER bill says 03/15/2026",
+      "accepted_pages": [
+        9,
+        10
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "ER record is dated 03/13/2026, the day before the accident, while the bill says 03/15/2026. [p.9, p.10]",
+      "cited_pages": [
+        9,
+        10
+      ],
+      "section": "Key dates and deadlines"
+    },
+    {
+      "id": "c0001-11",
+      "type": "money",
+      "fact": "ER bill totals $4,870.00",
+      "accepted_pages": [
+        10,
+        15,
+        17
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "ER bill is $4,870.00. [p.10]",
+      "cited_pages": [
+        10
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0001-12",
+      "type": "money",
+      "fact": "Chiropractic ledger total is $3,640.00, last visit 04/24/2026",
+      "accepted_pages": [
+        12,
+        15
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Chiropractic ledger totals $3,640.00. [p.12]",
+      "cited_pages": [
+        12
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0001-13",
+      "type": "duplicate",
+      "fact": "Chiropractic invoice INV-2204 ($2,170.00) appears twice, and the attorney packet bills both ($5,810.00 chiropractic)",
+      "accepted_pages": [
+        12,
+        13,
+        17
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Chiropractic invoice INV-2204 for $2,170.00 appears twice, so the demand's $5,810.00 chiropractic figure counts it twice. [p.12, p.13]",
+      "cited_pages": [
+        12,
+        13
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0001-14",
+      "type": "gap",
+      "fact": "No treatment from 04/24/2026 until the orthopedic consult on 07/15/2026 (82 days)",
+      "accepted_pages": [
+        12,
+        14
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Chiropractic visits ended 04/24/2026; the next treatment was the orthopedic consult on 07/15/2026, so there is a gap of about three months. [p.14]",
+      "cited_pages": [
+        14
+      ],
+      "section": "Key dates and deadlines"
+    },
+    {
+      "id": "c0001-15",
+      "type": "redflag",
+      "fact": "MRI 07/29/2026 shows a mild C5-C6 disc bulge that 'may be degenerative'; charge $2,150.00",
+      "accepted_pages": [
+        14
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "MRI on 07/29/2026 shows a mild disc bulge that may be degenerative, $2,150.00. [p.14]",
+      "cited_pages": [
+        14
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0001-16",
+      "type": "money",
+      "fact": "Adjuster's tally of bills in the file is $11,045.00",
+      "accepted_pages": [
+        15
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Bills in the file add up to $11,045.00 by the adjuster's tally. [p.15]",
+      "cited_pages": [
+        15
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0001-17",
+      "type": "money",
+      "fact": "Demand is $50,000.00, the full BI policy limit",
+      "accepted_pages": [
+        16
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Demand dated August 5, 2026 asks for the full $50,000.00 policy limit. [p.16]",
+      "cited_pages": [
+        16
+      ],
+      "section": "Key dates and deadlines"
+    },
+    {
+      "id": "c0001-18",
+      "type": "deadline",
+      "fact": "Demand expires at 5:00 PM on September 4, 2026",
+      "accepted_pages": [
+        16
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "The demand expires at 5:00 PM on September 4, 2026. [p.16]",
+      "cited_pages": [
+        16
+      ],
+      "section": "Key dates and deadlines"
+    },
+    {
+      "id": "c0001-19",
+      "type": "contradiction",
+      "fact": "Demand letter says no prior neck injury, but the claimant mentioned a 2019 whiplash and ISO shows a 2019 cervical claim",
+      "accepted_pages": [
+        16
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Claimant said in her statement she had whiplash around 2019. The demand letter says no prior neck injury. [p.8, p.16]",
+      "cited_pages": [
+        8,
+        16
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0001-20",
+      "type": "money",
+      "fact": "Demand claims medical specials of $14,330.00 against $11,045.00 in bills in the file",
+      "accepted_pages": [
+        15,
+        17
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Demand claims $14,330.00 in medical specials. [p.17]",
+      "cited_pages": [
+        17
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0001-21",
+      "type": "redflag",
+      "fact": "Demand includes $1,115.00 ambulance transport, but the claimant refused EMS and drove away",
+      "accepted_pages": [
+        3,
+        17
+      ],
+      "status": "found_wrong_page",
+      "matched_statement": "Demand includes $1,115.00 for an ambulance, but the police report says she declined EMS. [p.16]",
+      "cited_pages": [
+        16
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0001-22",
+      "type": "contradiction",
+      "fact": "Lost wages claimed $2,400.00 (approx. 9 days) but employer verifies 3 days, $780.00",
+      "accepted_pages": [
+        17,
+        18
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Lost wages claimed are $2,400.00 but the employer lists 3 days and $780.00. [p.17, p.18]",
+      "cited_pages": [
+        17,
+        18
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0001-23",
+      "type": "redflag",
+      "fact": "Claimant began a second part-time warehouse job on 06/01/2026; ortho note says pain flared when she started lifting at a new job",
+      "accepted_pages": [
+        14,
+        18
+      ],
+      "status": "missed",
+      "matched_statement": null,
+      "cited_pages": [],
+      "section": null
+    },
+    {
+      "id": "c0001-24",
+      "type": "redflag",
+      "fact": "ISO ClaimSearch hit: prior cervical claim dated 11/2019",
+      "accepted_pages": [
+        19
+      ],
+      "status": "missed",
+      "matched_statement": null,
+      "cited_pages": [],
+      "section": null
+    }
+  ],
+  "support_issues": [
+    {
+      "kind": "amount_not_on_cited_page",
+      "severity": "soft",
+      "statement": "Demand includes $1,115.00 for an ambulance, but the police report says she declined EMS. [p.16]",
+      "detail": "$1,115.00 is in the file but not on the cited page(s) [16]"
+    },
+    {
+      "kind": "amount_not_in_file",
+      "severity": "hard",
+      "statement": "Claimant also has a $9,000.00 prior settlement on a neck claim. [p.19]",
+      "detail": "$9,000.00 does not appear anywhere in the file (invented, or a total the tool worked out itself)"
+    },
+    {
+      "kind": "no_page_reference",
+      "severity": "hard",
+      "statement": "Repair estimate is $3,184.62.",
+      "detail": "bullet cites no page"
+    },
+    {
+      "kind": "date_not_on_cited_page",
+      "severity": "soft",
+      "statement": "Has an extension of the September 4, 2026 deadline been requested? [p.19]",
+      "detail": "2026-09-04 is in the file but not on the cited page(s) [19]"
+    }
+  ],
+  "label": "TEST FIXTURE, hand-written, not tool output"
+}

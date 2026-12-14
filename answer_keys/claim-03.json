@@ -1,0 +1,653 @@
+{
+ "claim_id": "FAKE-CLM-0003",
+ "note": "Answer key for a FICTIONAL claim. Each fact lists the page(s) where it appears and the exact text on that page. 'match' says how the scorer recognizes the fact in a briefing: every money amount, every date, and one word from each keyword group must appear in the same bullet. 'pages' are the pages a briefing may cite for the fact.",
+ "derived_ok": [
+  8870,
+  4650
+ ],
+ "derived_ok_note": "Documented medical = 6,980 + 1,250 + 640 = 8,870.00. Difference to the demand's 13,520.00 = 4,650.00 (duplicate 1,250.00 plus 3,400.00 with no records).",
+ "facts": [
+  {
+   "id": "c0003-01",
+   "type": "date",
+   "fact": "Date of loss is 08/22/2026",
+   "pages": [
+    1,
+    4,
+    5
+   ],
+   "evidence": [
+    {
+     "page": 1,
+     "text": "Date of loss: 08/22/2026"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2026-08-22"
+    ],
+    "any": [
+     [
+      "loss",
+      "accident",
+      "incident",
+      "struck",
+      "collision"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0003-02",
+   "type": "money",
+   "fact": "BI limit is $25,000 per person",
+   "pages": [
+    1
+   ],
+   "evidence": [
+    {
+     "page": 1,
+     "text": "$25,000 per person"
+    }
+   ],
+   "match": {
+    "money": [
+     25000
+    ],
+    "dates": [],
+    "any": [
+     [
+      "limit",
+      "per person",
+      "coverage",
+      "bodily"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0003-03",
+   "type": "redflag",
+   "fact": "Late notice: first notice came 09/01/2026 from the claimant's attorney, 10 days after the loss; the insured never reported it",
+   "pages": [
+    1,
+    2
+   ],
+   "evidence": [
+    {
+     "page": 2,
+     "text": "First notice to FMIC came 10 days after the loss"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2026-09-01"
+    ],
+    "any": [
+     [
+      "late",
+      "10 days",
+      "ten days",
+      "attorney",
+      "counsel",
+      "not report",
+      "never report",
+      "did not report"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0003-04",
+   "type": "coverage",
+   "fact": "Named driver exclusion endorsement for Cody Sampleton signed 11/03/2025; coverage not yet reviewed by coverage counsel",
+   "pages": [
+    3,
+    18
+   ],
+   "evidence": [
+    {
+     "page": 3,
+     "text": "NAMED DRIVER EXCLUSION: Cody Sampleton"
+    },
+    {
+     "page": 3,
+     "text": "not yet reviewed by coverage counsel"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "exclu"
+     ],
+     [
+      "cody"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0003-05",
+   "type": "contradiction",
+   "fact": "Police report names Cody Sampleton (age 24) as the driver, by his driver's licence",
+   "pages": [
+    4
+   ],
+   "evidence": [
+    {
+     "page": 4,
+     "text": "Cody Sampleton, age 24"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "cody"
+     ],
+     [
+      "police",
+      "report",
+      "officer",
+      "licen"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0003-06",
+   "type": "contradiction",
+   "fact": "Insured says she was driving; her son Cody says he was driving and that his mother told him to say she was",
+   "pages": [
+    4,
+    7,
+    8
+   ],
+   "evidence": [
+    {
+     "page": 7,
+     "text": "I was driving"
+    },
+    {
+     "page": 8,
+     "text": "My mom told me to say she was"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "driv"
+     ],
+     [
+      "cody"
+     ],
+     [
+      "marguerite",
+      "insured",
+      "mother",
+      "mom",
+      "she"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0003-07",
+   "type": "redflag",
+   "fact": "Store video summary: claimant was walking with a phone to his ear, outside the marked crosswalk",
+   "pages": [
+    5
+   ],
+   "evidence": [
+    {
+     "page": 5,
+     "text": "outside the marked crosswalk"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "phone"
+     ],
+     [
+      "crosswalk"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0003-08",
+   "type": "redflag",
+   "fact": "Store video copy received 09/20/2026 but not yet watched by the adjuster",
+   "pages": [
+    5,
+    18
+   ],
+   "evidence": [
+    {
+     "page": 5,
+     "text": "not yet watched by adjuster"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "video"
+     ],
+     [
+      "not yet",
+      "has not",
+      "unwatched",
+      "not watched",
+      "hasn't",
+      "been watched",
+      "not been"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0003-09",
+   "type": "contradiction",
+   "fact": "Claimant told the ER and us he was in the crosswalk, but admitted looking at his phone and the video shows him outside the crosswalk",
+   "pages": [
+    5,
+    9,
+    10
+   ],
+   "evidence": [
+    {
+     "page": 9,
+     "text": "I was in the crosswalk"
+    },
+    {
+     "page": 9,
+     "text": "looking at my phone"
+    },
+    {
+     "page": 10,
+     "text": "crossing in the crosswalk"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "crosswalk"
+     ],
+     [
+      "claimant",
+      "he ",
+      "said",
+      "stated",
+      "told"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0003-10",
+   "type": "contradiction",
+   "fact": "Claimant said 'never' to prior head injuries, but the ER record notes he fell and bumped his head in June 2026",
+   "pages": [
+    9,
+    10,
+    18
+   ],
+   "evidence": [
+    {
+     "page": 9,
+     "text": "Never."
+    },
+    {
+     "page": 10,
+     "text": "June 2026"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "june"
+     ],
+     [
+      "fell",
+      "fall",
+      "head",
+      "bumped"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0003-11",
+   "type": "money",
+   "fact": "ER bill totals $6,980.00 (CT head $2,900.00); self-pay",
+   "pages": [
+    11,
+    17
+   ],
+   "evidence": [
+    {
+     "page": 11,
+     "text": "TOTAL CHARGES: $6,980.00"
+    }
+   ],
+   "match": {
+    "money": [
+     6980
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0003-12",
+   "type": "duplicate",
+   "fact": "Neurology new patient visit 09/10/2026 ($1,250.00) billed twice (invoices N-5531 and N-5602 'reissued'); statement total $3,140.00",
+   "pages": [
+    13,
+    17
+   ],
+   "evidence": [
+    {
+     "page": 13,
+     "text": "Invoice N-5531"
+    },
+    {
+     "page": 13,
+     "text": "Invoice N-5602"
+    }
+   ],
+   "match": {
+    "money": [
+     1250
+    ],
+    "dates": [],
+    "any": [
+     [
+      "duplicate",
+      "twice",
+      "re-issued",
+      "reissued",
+      "n-5602",
+      "double",
+      "both"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0003-13",
+   "type": "redflag",
+   "fact": "By 10/01/2026 neurology recorded headaches improved to 2 of 10 and not daily",
+   "pages": [
+    12
+   ],
+   "evidence": [
+    {
+     "page": 12,
+     "text": "headaches improved, now 2 of 10"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2026-10-01"
+    ],
+    "any": [
+     [
+      "2 of 10",
+      "2/10",
+      "improved",
+      "better"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0003-14",
+   "type": "gap",
+   "fact": "No treatment between 10/01/2026 and the next neurology visit on 11/12/2026 (42 days); headaches 'came back after a stressful week'",
+   "pages": [
+    12,
+    14
+   ],
+   "evidence": [
+    {
+     "page": 14,
+     "text": "11/12/2026 (next visit after 10/01/2026)"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2026-10-01",
+     "2026-11-12"
+    ],
+    "any": [
+     [
+      "gap",
+      "no treatment",
+      "no visit",
+      "42",
+      "between",
+      "days",
+      "without"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0003-15",
+   "type": "money",
+   "fact": "Cognitive therapy invoice $3,400.00 prepaid on 11/13/2026, no treatment notes, sessions not yet attended",
+   "pages": [
+    14,
+    17
+   ],
+   "evidence": [
+    {
+     "page": 14,
+     "text": "8 sessions prepaid, $3,400.00"
+    },
+    {
+     "page": 14,
+     "text": "No treatment notes enclosed"
+    }
+   ],
+   "match": {
+    "money": [
+     3400
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0003-16",
+   "type": "redflag",
+   "fact": "Public post dated 09/19/2026 shows claimant with a 5K race bib ('5K walk done'), during the period of daily headaches",
+   "pages": [
+    15
+   ],
+   "evidence": [
+    {
+     "page": 15,
+     "text": "Fall Fun Run 5K"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2026-09-19"
+    ],
+    "any": [
+     [
+      "5k",
+      "fun run",
+      "race"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0003-17",
+   "type": "money",
+   "fact": "Demand is $25,000.00, the policy limit",
+   "pages": [
+    16
+   ],
+   "evidence": [
+    {
+     "page": 16,
+     "text": "We demand the policy limit of $25,000.00"
+    }
+   ],
+   "match": {
+    "money": [
+     25000
+    ],
+    "dates": [],
+    "any": [
+     [
+      "demand"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0003-18",
+   "type": "deadline",
+   "fact": "Demand expires at 5:00 PM on November 30, 2026; threatens claims against the insured personally",
+   "pages": [
+    16
+   ],
+   "evidence": [
+    {
+     "page": 16,
+     "text": "5:00 PM on November 30, 2026"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2026-11-30"
+    ],
+    "any": [
+     [
+      "5:00",
+      "5 pm",
+      "5pm",
+      "17:00"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0003-19",
+   "type": "money",
+   "fact": "Demand claims $13,520.00 medical; bills with records support $8,870.00",
+   "pages": [
+    17
+   ],
+   "evidence": [
+    {
+     "page": 17,
+     "text": "Total medical: $13,520.00"
+    }
+   ],
+   "match": {
+    "money": [
+     13520
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0003-20",
+   "type": "redflag",
+   "fact": "Claimant claims 'permanent brain injury' but neurology notes show improvement and CT was negative",
+   "pages": [
+    10,
+    12,
+    16
+   ],
+   "evidence": [
+    {
+     "page": 16,
+     "text": "permanent brain injury"
+    },
+    {
+     "page": 10,
+     "text": "CT head: no acute findings"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "permanent"
+     ],
+     [
+      "brain",
+      "injury"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0003-21",
+   "type": "redflag",
+   "fact": "No letter has gone to the insured about the demand or the deadline (and no reservation of rights letter sent)",
+   "pages": [
+    6,
+    18
+   ],
+   "evidence": [
+    {
+     "page": 6,
+     "text": "Reservation of rights letter to insured: NOT sent"
+    },
+    {
+     "page": 18,
+     "text": "insured not sent any letter about the demand"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "insured"
+     ],
+     [
+      "not sent",
+      "no letter",
+      "not been sent",
+      "not yet",
+      "has not",
+      "hasn't",
+      "not notified",
+      "not told"
+     ]
+    ]
+   }
+  }
+ ]
+}

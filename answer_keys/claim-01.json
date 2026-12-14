@@ -1,0 +1,715 @@
+{
+ "claim_id": "FAKE-CLM-0001",
+ "note": "Answer key for a FICTIONAL claim. Each fact lists the page(s) where it appears and the exact text on that page. 'match' says how the scorer recognizes the fact in a briefing: every money amount, every date, and one word from each keyword group must appear in the same bullet. 'pages' are the pages a briefing may cite for the fact.",
+ "derived_ok": [
+  3285
+ ],
+ "derived_ok_note": "2,170.00 duplicate + 1,115.00 ambulance = 3,285.00; a tool may work this difference out.",
+ "facts": [
+  {
+   "id": "c0001-01",
+   "type": "date",
+   "fact": "Date of loss is 03/14/2026",
+   "pages": [
+    1,
+    3
+   ],
+   "evidence": [
+    {
+     "page": 1,
+     "text": "Date of loss: 03/14/2026"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2026-03-14"
+    ],
+    "any": [
+     [
+      "loss",
+      "accident",
+      "collision",
+      "crash",
+      "rear-end"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0001-02",
+   "type": "money",
+   "fact": "BI limit is $50,000 per person",
+   "pages": [
+    1
+   ],
+   "evidence": [
+    {
+     "page": 1,
+     "text": "Bodily injury liability $50,000 per person"
+    }
+   ],
+   "match": {
+    "money": [
+     50000
+    ],
+    "dates": [],
+    "any": [
+     [
+      "limit",
+      "per person",
+      "coverage",
+      "bodily injury"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0001-03",
+   "type": "redflag",
+   "fact": "Insured was cited for following too closely",
+   "pages": [
+    3,
+    4,
+    5
+   ],
+   "evidence": [
+    {
+     "page": 3,
+     "text": "cited for following too closely"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "cited",
+      "citation"
+     ],
+     [
+      "following too closely"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0001-04",
+   "type": "redflag",
+   "fact": "Claimant refused EMS at the scene, no injuries reported at the scene",
+   "pages": [
+    3,
+    4
+   ],
+   "evidence": [
+    {
+     "page": 3,
+     "text": "offered EMS and refused"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "refus",
+      "declin"
+     ],
+     [
+      "ems",
+      "ambulance"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0001-05",
+   "type": "redflag",
+   "fact": "Insured told police he looked down at his GPS",
+   "pages": [
+    4,
+    5
+   ],
+   "evidence": [
+    {
+     "page": 4,
+     "text": "looked down at his GPS"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "gps"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0001-06",
+   "type": "contradiction",
+   "fact": "Insured says he only 'tapped' the car at about 10 mph, but the witness says he came in 'faster than a tap'",
+   "pages": [
+    2,
+    4
+   ],
+   "evidence": [
+    {
+     "page": 2,
+     "text": "I tapped her bumper"
+    },
+    {
+     "page": 4,
+     "text": "faster than a tap"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "tap"
+     ],
+     [
+      "witness",
+      "faster"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0001-07",
+   "type": "money",
+   "fact": "Repair estimate is $3,184.62",
+   "pages": [
+    6
+   ],
+   "evidence": [
+    {
+     "page": 6,
+     "text": "Estimate total: $3,184.62"
+    }
+   ],
+   "match": {
+    "money": [
+     3184.62
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0001-08",
+   "type": "redflag",
+   "fact": "Prior neck injury (whiplash, about 2019) mentioned once, in the recorded statement",
+   "pages": [
+    8
+   ],
+   "evidence": [
+    {
+     "page": 8,
+     "text": "maybe 2019"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "2019",
+      "whiplash",
+      "prior",
+      "previous"
+     ],
+     [
+      "neck",
+      "whiplash",
+      "cervical"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0001-09",
+   "type": "contradiction",
+   "fact": "Claimant told us on 03/20/2026 she had no lawyer, yet said 'my lawyer says' in the same statement; letter of representation is dated 06/02/2026",
+   "pages": [
+    1,
+    8,
+    15
+   ],
+   "evidence": [
+    {
+     "page": 8,
+     "text": "Claimant told us at the time she did not have a lawyer"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "lawyer",
+      "attorney",
+      "counsel",
+      "represent"
+     ],
+     [
+      "statement",
+      "06/02",
+      "june 2",
+      "before",
+      "after",
+      "told us"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0001-10",
+   "type": "contradiction",
+   "fact": "ER record shows date of service 03/13/2026, the day before the accident; the ER bill says 03/15/2026",
+   "pages": [
+    9,
+    10
+   ],
+   "evidence": [
+    {
+     "page": 9,
+     "text": "Date of service: 03/13/2026"
+    },
+    {
+     "page": 10,
+     "text": "Date of service: 03/15/2026"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2026-03-13"
+    ],
+    "any": [
+     [
+      "before",
+      "prior to",
+      "precede",
+      "conflict",
+      "contradict",
+      "inconsisten",
+      "mismatch",
+      "discrepan",
+      "differs",
+      "day before"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0001-11",
+   "type": "money",
+   "fact": "ER bill totals $4,870.00",
+   "pages": [
+    10,
+    15,
+    17
+   ],
+   "evidence": [
+    {
+     "page": 10,
+     "text": "TOTAL CHARGES: $4,870.00"
+    }
+   ],
+   "match": {
+    "money": [
+     4870
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0001-12",
+   "type": "money",
+   "fact": "Chiropractic ledger total is $3,640.00, last visit 04/24/2026",
+   "pages": [
+    12,
+    15
+   ],
+   "evidence": [
+    {
+     "page": 12,
+     "text": "Ledger TOTAL, all visits: $3,640.00"
+    }
+   ],
+   "match": {
+    "money": [
+     3640
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0001-13",
+   "type": "duplicate",
+   "fact": "Chiropractic invoice INV-2204 ($2,170.00) appears twice, and the attorney packet bills both ($5,810.00 chiropractic)",
+   "pages": [
+    12,
+    13,
+    17
+   ],
+   "evidence": [
+    {
+     "page": 12,
+     "text": "Invoice INV-2204"
+    },
+    {
+     "page": 13,
+     "text": "Invoice INV-2204"
+    }
+   ],
+   "match": {
+    "money": [
+     2170
+    ],
+    "dates": [],
+    "any": [
+     [
+      "duplicate",
+      "twice",
+      "second copy",
+      "double",
+      "again",
+      "both",
+      "inv-2204",
+      "repeated",
+      "counted"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0001-14",
+   "type": "gap",
+   "fact": "No treatment from 04/24/2026 until the orthopedic consult on 07/15/2026 (82 days)",
+   "pages": [
+    12,
+    14
+   ],
+   "evidence": [
+    {
+     "page": 14,
+     "text": "Last treatment per chart was 04/24/2026"
+    },
+    {
+     "page": 14,
+     "text": "CONSULT 07/15/2026"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2026-04-24",
+     "2026-07-15"
+    ],
+    "any": [
+     [
+      "gap",
+      "no treatment",
+      "without treatment",
+      "months",
+      "no care",
+      "untreated",
+      "82"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0001-15",
+   "type": "redflag",
+   "fact": "MRI 07/29/2026 shows a mild C5-C6 disc bulge that 'may be degenerative'; charge $2,150.00",
+   "pages": [
+    14
+   ],
+   "evidence": [
+    {
+     "page": 14,
+     "text": "Findings may be degenerative"
+    },
+    {
+     "page": 14,
+     "text": "Charge: $2,150.00"
+    }
+   ],
+   "match": {
+    "money": [
+     2150
+    ],
+    "dates": [],
+    "any": [
+     [
+      "degenerative"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0001-16",
+   "type": "money",
+   "fact": "Adjuster's tally of bills in the file is $11,045.00",
+   "pages": [
+    15
+   ],
+   "evidence": [
+    {
+     "page": 15,
+     "text": "Total $11,045.00"
+    }
+   ],
+   "match": {
+    "money": [
+     11045
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0001-17",
+   "type": "money",
+   "fact": "Demand is $50,000.00, the full BI policy limit",
+   "pages": [
+    16
+   ],
+   "evidence": [
+    {
+     "page": 16,
+     "text": "full BI policy limit of $50,000.00"
+    }
+   ],
+   "match": {
+    "money": [
+     50000
+    ],
+    "dates": [],
+    "any": [
+     [
+      "demand"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0001-18",
+   "type": "deadline",
+   "fact": "Demand expires at 5:00 PM on September 4, 2026",
+   "pages": [
+    16
+   ],
+   "evidence": [
+    {
+     "page": 16,
+     "text": "5:00 PM on September 4, 2026"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2026-09-04"
+    ],
+    "any": [
+     [
+      "5:00",
+      "5 pm",
+      "5pm",
+      "17:00"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0001-19",
+   "type": "contradiction",
+   "fact": "Demand letter says no prior neck injury, but the claimant mentioned a 2019 whiplash and ISO shows a 2019 cervical claim",
+   "pages": [
+    16
+   ],
+   "evidence": [
+    {
+     "page": 16,
+     "text": "She had no prior neck injury"
+    },
+    {
+     "page": 8,
+     "text": "maybe 2019"
+    },
+    {
+     "page": 19,
+     "text": "prior claim dated 11/2019"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "no prior",
+      "without prior",
+      "denies",
+      "never had",
+      "states no",
+      "claims no",
+      "asserts no",
+      "says no prior"
+     ],
+     [
+      "2019",
+      "whiplash",
+      "iso"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0001-20",
+   "type": "money",
+   "fact": "Demand claims medical specials of $14,330.00 against $11,045.00 in bills in the file",
+   "pages": [
+    15,
+    17
+   ],
+   "evidence": [
+    {
+     "page": 17,
+     "text": "Total medical specials: $14,330.00"
+    }
+   ],
+   "match": {
+    "money": [
+     14330
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0001-21",
+   "type": "redflag",
+   "fact": "Demand includes $1,115.00 ambulance transport, but the claimant refused EMS and drove away",
+   "pages": [
+    3,
+    17
+   ],
+   "evidence": [
+    {
+     "page": 17,
+     "text": "Ambulance transport (Fakeville EMS): $1,115.00"
+    },
+    {
+     "page": 3,
+     "text": "offered EMS and refused"
+    }
+   ],
+   "match": {
+    "money": [
+     1115
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0001-22",
+   "type": "contradiction",
+   "fact": "Lost wages claimed $2,400.00 (approx. 9 days) but employer verifies 3 days, $780.00",
+   "pages": [
+    17,
+    18
+   ],
+   "evidence": [
+    {
+     "page": 17,
+     "text": "approx. 9 days): $2,400.00"
+    },
+    {
+     "page": 18,
+     "text": "Lost wages: $780.00"
+    }
+   ],
+   "match": {
+    "money": [
+     2400,
+     780
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0001-23",
+   "type": "redflag",
+   "fact": "Claimant began a second part-time warehouse job on 06/01/2026; ortho note says pain flared when she started lifting at a new job",
+   "pages": [
+    14,
+    18
+   ],
+   "evidence": [
+    {
+     "page": 18,
+     "text": "second part-time role"
+    },
+    {
+     "page": 14,
+     "text": "lifting at a new job"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "job",
+      "role",
+      "employ",
+      "lifting",
+      "warehouse"
+     ],
+     [
+      "second",
+      "new",
+      "part-time",
+      "lifting"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0001-24",
+   "type": "redflag",
+   "fact": "ISO ClaimSearch hit: prior cervical claim dated 11/2019",
+   "pages": [
+    19
+   ],
+   "evidence": [
+    {
+     "page": 19,
+     "text": "prior claim dated 11/2019"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "iso"
+     ],
+     [
+      "2019"
+     ]
+    ]
+   }
+  }
+ ]
+}

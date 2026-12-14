@@ -1,0 +1,665 @@
+{
+ "claim_id": "FAKE-CLM-0004",
+ "note": "Answer key for a FICTIONAL claim. Each fact lists the page(s) where it appears and the exact text on that page. 'match' says how the scorer recognizes the fact in a briefing: every money amount, every date, and one word from each keyword group must appear in the same bullet. 'pages' are the pages a briefing may cite for the fact.",
+ "derived_ok": [
+  22525
+ ],
+ "derived_ok_note": "Documented medical = 3,850 + 425 + 2,700 + 1,950 + 13,600 (two injections with op notes) = 22,525.00. The difference to the demand's 29,325.00 is 6,800.00 (third injection with no op note), which is in the file.",
+ "facts": [
+  {
+   "id": "c0004-01",
+   "type": "date",
+   "fact": "Date of loss is 02/10/2026",
+   "pages": [
+    1,
+    3
+   ],
+   "evidence": [
+    {
+     "page": 1,
+     "text": "Date of loss: 02/10/2026"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2026-02-10"
+    ],
+    "any": [
+     [
+      "loss",
+      "accident",
+      "collision",
+      "crash"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0004-02",
+   "type": "money",
+   "fact": "Limits are $50,000 per person and $100,000 per accident",
+   "pages": [
+    1
+   ],
+   "evidence": [
+    {
+     "page": 1,
+     "text": "$50,000 per person / $100,000 per accident"
+    }
+   ],
+   "match": {
+    "money": [
+     50000,
+     100000
+    ],
+    "dates": [],
+    "any": [
+     [
+      "limit",
+      "per person",
+      "coverage"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0004-03",
+   "type": "contradiction",
+   "fact": "Insured's FNOL said the road was wet and slick; police say dry; insured later said it was dry",
+   "pages": [
+    2,
+    3,
+    6
+   ],
+   "evidence": [
+    {
+     "page": 2,
+     "text": "road was wet and slick"
+    },
+    {
+     "page": 3,
+     "text": "Road surface: DRY"
+    },
+    {
+     "page": 6,
+     "text": "I think it was dry actually"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "wet"
+     ],
+     [
+      "dry"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0004-04",
+   "type": "redflag",
+   "fact": "Insured was cited for following too closely",
+   "pages": [
+    3,
+    18
+   ],
+   "evidence": [
+    {
+     "page": 3,
+     "text": "cited for following too closely"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "cited",
+      "citation"
+     ],
+     [
+      "following too closely"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0004-05",
+   "type": "redflag",
+   "fact": "Insured admitted looking at the radio screen; she says about 45 mph, trooper estimates 30 to 35 mph at impact; she told FNOL about 25",
+   "pages": [
+    2,
+    4,
+    6
+   ],
+   "evidence": [
+    {
+     "page": 4,
+     "text": "looked at the radio screen"
+    },
+    {
+     "page": 2,
+     "text": "maybe 25"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "radio",
+      "screen"
+     ],
+     [
+      "45",
+      "30",
+      "35",
+      "25",
+      "speed",
+      "mph"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0004-06",
+   "type": "contradiction",
+   "fact": "Passenger Placeholdson had no complaint of pain at the scene and declined EMS, but later said his back hurt right away",
+   "pages": [
+    3,
+    7
+   ],
+   "evidence": [
+    {
+     "page": 3,
+     "text": "no complaint of pain at the scene"
+    },
+    {
+     "page": 7,
+     "text": "My back started hurting right away"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "scene",
+      "right away"
+     ],
+     [
+      "declin",
+      "refus",
+      "no complaint",
+      "no pain",
+      "not hurt",
+      "denied"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0004-07",
+   "type": "contradiction",
+   "fact": "Claimant said 'never' to prior back problems, but family practice records show low back pain with leg pain on 11/12/2024",
+   "pages": [
+    7,
+    8,
+    10,
+    16,
+    18
+   ],
+   "evidence": [
+    {
+     "page": 7,
+     "text": "No. Never. This is the first time."
+    },
+    {
+     "page": 8,
+     "text": "Visit 11/12/2024"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2024-11-12"
+    ],
+    "any": [
+     [
+      "back"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0004-08",
+   "type": "money",
+   "fact": "ER visit was 02/11/2026, the day after the accident; bill $3,850.00",
+   "pages": [
+    9,
+    19
+   ],
+   "evidence": [
+    {
+     "page": 9,
+     "text": "ED itemized bill: $3,850.00"
+    },
+    {
+     "page": 9,
+     "text": "day after the accident"
+    }
+   ],
+   "match": {
+    "money": [
+     3850
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0004-09",
+   "type": "redflag",
+   "fact": "Treatment is on a letter of protection (lien) arranged by his lawyer, signed 02/17/2026",
+   "pages": [
+    7,
+    10,
+    19
+   ],
+   "evidence": [
+    {
+     "page": 10,
+     "text": "Letter of protection signed 02/17/2026"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "letter of protection",
+      "lien",
+      "lop"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0004-10",
+   "type": "redflag",
+   "fact": "MRI 04/14/2026 shows L4-L5 protrusion with multilevel degenerative changes; 'may be acute or chronic'; charge $1,950.00",
+   "pages": [
+    11
+   ],
+   "evidence": [
+    {
+     "page": 11,
+     "text": "Multilevel degenerative disc changes"
+    },
+    {
+     "page": 11,
+     "text": "Charge: $1,950.00"
+    }
+   ],
+   "match": {
+    "money": [
+     1950
+    ],
+    "dates": [],
+    "any": [
+     [
+      "degenerative",
+      "chronic"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0004-11",
+   "type": "money",
+   "fact": "Injections #1 (05/05/2026) and #2 (06/16/2026) are documented with operative notes, $6,800.00 each",
+   "pages": [
+    12,
+    13
+   ],
+   "evidence": [
+    {
+     "page": 12,
+     "text": "INJECTION #1, 05/05/2026"
+    },
+    {
+     "page": 13,
+     "text": "INJECTION #2, 06/16/2026"
+    }
+   ],
+   "match": {
+    "money": [
+     6800
+    ],
+    "dates": [],
+    "any": [
+     [
+      "05/05",
+      "may 5",
+      "06/16",
+      "june 16",
+      "#1",
+      "#2",
+      "two",
+      "injections 1",
+      "injection #1",
+      "injection #2"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0004-12",
+   "type": "duplicate",
+   "fact": "A third injection ($6,800.00) is billed on 07/28/2026 with no operative note in the file",
+   "pages": [
+    14,
+    18,
+    19
+   ],
+   "evidence": [
+    {
+     "page": 14,
+     "text": "No operative note for 07/28/2026"
+    }
+   ],
+   "match": {
+    "money": [
+     6800
+    ],
+    "dates": [
+     "2026-07-28"
+    ],
+    "any": [
+     [
+      "no operative",
+      "no op note",
+      "no op-note",
+      "missing",
+      "not documented",
+      "undocumented",
+      "no note",
+      "without",
+      "lacks",
+      "unsupported",
+      "no record",
+      "not in"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0004-13",
+   "type": "money",
+   "fact": "Injections billed total $20,400.00 for three",
+   "pages": [
+    14,
+    19
+   ],
+   "evidence": [
+    {
+     "page": 14,
+     "text": "Total injections billed: $20,400.00"
+    }
+   ],
+   "match": {
+    "money": [
+     20400
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0004-14",
+   "type": "gap",
+   "fact": "No clinic visit or treatment recorded between 06/16/2026 and 07/28/2026 (42 days)",
+   "pages": [
+    14,
+    15
+   ],
+   "evidence": [
+    {
+     "page": 14,
+     "text": "No clinic visit note between 06/16/2026 and 07/28/2026"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2026-06-16",
+     "2026-07-28"
+    ],
+    "any": [
+     [
+      "gap",
+      "no treatment",
+      "no recorded",
+      "no clinic",
+      "no visit",
+      "42",
+      "no note",
+      "without"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0004-15",
+   "type": "redflag",
+   "fact": "Public post 06/27/2026 shows him lifting a cooler onto a boat and wake-surfing, inside that gap; identity probable, not confirmed",
+   "pages": [
+    15
+   ],
+   "evidence": [
+    {
+     "page": 15,
+     "text": "Public post dated 06/27/2026"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2026-06-27"
+    ],
+    "any": [
+     [
+      "lake",
+      "boat",
+      "surf",
+      "cooler",
+      "social"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0004-16",
+   "type": "money",
+   "fact": "Surgery (microdiscectomy) only mentioned as possible; estimate $98,000.00, not scheduled or performed",
+   "pages": [
+    16,
+    19
+   ],
+   "evidence": [
+    {
+     "page": 16,
+     "text": "$98,000.00 (not scheduled, not performed)"
+    }
+   ],
+   "match": {
+    "money": [
+     98000
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0004-17",
+   "type": "money",
+   "fact": "Second claimant Keisha Mockingbird demands $60,000.00; bills $9,800.00, treatment ended 05/30/2026, no deadline",
+   "pages": [
+    17,
+    20
+   ],
+   "evidence": [
+    {
+     "page": 17,
+     "text": "We demand $60,000.00"
+    },
+    {
+     "page": 17,
+     "text": "Treatment ended 05/30/2026"
+    }
+   ],
+   "match": {
+    "money": [
+     60000
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0004-18",
+   "type": "redflag",
+   "fact": "The two demands ($60,000 plus $50,000 = $110,000) together exceed the $100,000 per-accident limit",
+   "pages": [
+    20
+   ],
+   "evidence": [
+    {
+     "page": 20,
+     "text": "= $110,000, above the $100,000 per-accident limit"
+    }
+   ],
+   "match": {
+    "money": [
+     110000
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0004-19",
+   "type": "money",
+   "fact": "Placeholdson demands $50,000.00, the per-person limit",
+   "pages": [
+    18
+   ],
+   "evidence": [
+    {
+     "page": 18,
+     "text": "per-person policy limit of $50,000.00"
+    }
+   ],
+   "match": {
+    "money": [
+     50000
+    ],
+    "dates": [],
+    "any": [
+     [
+      "demand"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0004-20",
+   "type": "deadline",
+   "fact": "Placeholdson demand expires at 3:00 PM on November 19, 2026",
+   "pages": [
+    18,
+    20
+   ],
+   "evidence": [
+    {
+     "page": 18,
+     "text": "3:00 PM on November 19, 2026"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [
+     "2026-11-19"
+    ],
+    "any": [
+     [
+      "3:00",
+      "3 pm",
+      "3pm",
+      "15:00"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c0004-21",
+   "type": "money",
+   "fact": "Demand lists past medical of $29,325.00 and a future surgery estimate of $98,000.00",
+   "pages": [
+    19
+   ],
+   "evidence": [
+    {
+     "page": 19,
+     "text": "Past medical total: $29,325.00"
+    }
+   ],
+   "match": {
+    "money": [
+     29325
+    ],
+    "dates": [],
+    "any": []
+   }
+  },
+  {
+   "id": "c0004-22",
+   "type": "redflag",
+   "fact": "No letter has gone to the insured about the demands or her exposure; no extension requested",
+   "pages": [
+    20
+   ],
+   "evidence": [
+    {
+     "page": 20,
+     "text": "No letter yet to insured about the demands"
+    },
+    {
+     "page": 20,
+     "text": "not yet requested"
+    }
+   ],
+   "match": {
+    "money": [],
+    "dates": [],
+    "any": [
+     [
+      "insured"
+     ],
+     [
+      "not yet",
+      "no letter",
+      "has not",
+      "not been",
+      "no extension",
+      "hasn't"
+     ]
+    ]
+   }
+  }
+ ]
+}
