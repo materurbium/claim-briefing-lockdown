@@ -1,0 +1,21 @@
+{
+ "note": "Parties a claim system would already know (FICTIONAL). Everyone else is found by pattern rules.",
+ "people": [
+  {
+   "name": "Barnaby Fenwick",
+   "role": "insured"
+  },
+  {
+   "name": "Dana Quillfeather",
+   "role": "claimant"
+  },
+  {
+   "name": "Rowan Notarealman",
+   "role": "claimant counsel"
+  },
+  {
+   "name": "Pat Placeholder",
+   "role": "adjuster"
+  }
+ ]
+}

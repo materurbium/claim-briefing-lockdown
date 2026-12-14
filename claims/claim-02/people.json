@@ -1,0 +1,21 @@
+{
+ "note": "Parties a claim system would already know (FICTIONAL). Everyone else is found by pattern rules.",
+ "people": [
+  {
+   "name": "Ingrid Paperstone",
+   "role": "insured"
+  },
+  {
+   "name": "Tomasz Bellwether",
+   "role": "claimant"
+  },
+  {
+   "name": "Hollis Fakely",
+   "role": "claimant counsel"
+  },
+  {
+   "name": "Morgan Stand-In",
+   "role": "adjuster"
+  }
+ ]
+}

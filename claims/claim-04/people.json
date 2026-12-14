@@ -1,0 +1,25 @@
+{
+ "note": "Parties a claim system would already know (FICTIONAL). Everyone else is found by pattern rules.",
+ "people": [
+  {
+   "name": "Octavia Fillerdon",
+   "role": "insured"
+  },
+  {
+   "name": "Jerome Placeholdson",
+   "role": "claimant"
+  },
+  {
+   "name": "Keisha Mockingbird",
+   "role": "claimant"
+  },
+  {
+   "name": "Lorenzo Notarealli",
+   "role": "claimant counsel"
+  },
+  {
+   "name": "Sam Sample-Name",
+   "role": "adjuster"
+  }
+ ]
+}

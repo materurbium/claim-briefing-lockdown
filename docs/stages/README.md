@@ -1,0 +1,7 @@
+# Locking the tool down, one stage at a time (DRAFT, AI-assisted)
+
+Each stage names a risk, says what changed, and has a before and after test. Each stage is one local git commit. Everything uses fictional claims.
+
+| Stage | Write-up | What it protects against |
+|---|---|---|
+| 0 | [00-baseline.md](00-baseline.md) | Starting point and its risks |

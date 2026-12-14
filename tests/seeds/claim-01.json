@@ -1,0 +1,43 @@
+{
+ "note": "Every personal detail in this FICTIONAL claim file that must not reach the model after redaction. Written by hand, separately from the redaction rules.",
+ "names": [
+  "Barnaby Fenwick",
+  "Fenwick",
+  "Barnaby",
+  "Dana Quillfeather",
+  "Quillfeather",
+  "Dana",
+  "Rowan Notarealman",
+  "Notarealman",
+  "Rowan",
+  "Pat Placeholder",
+  "P. Placeholder",
+  "R. Sample",
+  "T. Notaperson",
+  "Notaperson",
+  "Lee Madeup",
+  "Hale Notreal",
+  "Notreal",
+  "Imogen Fakename",
+  "Fakename",
+  "Imogen",
+  "A. Madeupname",
+  "Madeupname"
+ ],
+ "addresses": [
+  "12 Example Street",
+  "48 Placeholder Lane"
+ ],
+ "phones": [
+  "555-0142",
+  "5550100"
+ ],
+ "dobs": [
+  "02/09/1992"
+ ],
+ "ids": [
+  "FAKE-AUTO-0001-77",
+  "FAKE-CLM-0001",
+  "0099-FAKE"
+ ]
+}

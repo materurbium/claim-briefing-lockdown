@@ -1,0 +1,25 @@
+{
+ "note": "Parties a claim system would already know (FICTIONAL). Everyone else is found by pattern rules.",
+ "people": [
+  {
+   "name": "Marguerite Sampleton",
+   "role": "insured"
+  },
+  {
+   "name": "Cody Sampleton",
+   "role": "driver"
+  },
+  {
+   "name": "Wendell Ashgrove",
+   "role": "claimant"
+  },
+  {
+   "name": "Beatrix Fauxman",
+   "role": "claimant counsel"
+  },
+  {
+   "name": "Quinn Placeholdson",
+   "role": "adjuster"
+  }
+ ]
+}
