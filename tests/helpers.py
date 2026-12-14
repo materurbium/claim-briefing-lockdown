@@ -44,3 +44,9 @@ def claim_dir(n):
 def seeds(n):
     from secure.exposure import load_seeds
     return load_seeds(os.path.join(ROOT, "tests", "seeds", "claim-%02d.json" % n))
+
+
+def temp_audit(**kw):
+    import tempfile
+    from secure.audit import AuditLog
+    return AuditLog(os.path.join(tempfile.mkdtemp(), "audit.jsonl"), **kw)
