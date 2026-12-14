@@ -10,3 +10,4 @@ Each stage names a risk, says what changed, and has a before and after test. Eac
 | 3 | [03-audit-log.md](03-audit-log.md) | No record, or a record that can be quietly edited |
 | 4 | [04-leak-and-trick-tests.md](04-leak-and-trick-tests.md) | Hidden orders in the file, leaks in the answer |
 | 5 | [05-data-handling.md](05-data-handling.md) | What leaves the machine, and Google's stated terms |
+| 6 | [06-compliance-checklist.md](06-compliance-checklist.md) | Map to OWASP Top 10 for LLMs and NIST AI RMF, with gaps |

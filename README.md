@@ -89,6 +89,24 @@ By hand I checked the 14 misses and the one "wrong page". Four were facts the br
 
 Briefings are in `results/briefings/`, scores in `results/scores/`, and the table in `results/summary.md`.
 
+## Locking it down, one stage at a time (DRAFT, AI-assisted)
+
+The plain version above sends the whole claim file to the model. The stages in [docs/stages/](docs/stages/README.md) add one protection at a time, each with a before and after test:
+
+| Stage | What it adds |
+|---|---|
+| 0 | The starting point and its risks, measured |
+| 1 | Personal details are replaced by tokens before anything is sent; names come back for the adjuster |
+| 2 | Adjusters can brief only their own claims; refused before any file is read or model is called |
+| 3 | A tamper-evident audit log |
+| 4 | Defenses against tricks hidden in the file, and checks on the answer; attack files in claims_attack/ |
+| 5 | What leaves the machine, and what the model company's published terms say |
+| 6 | A plain-language checklist against the OWASP Top 10 for LLM Applications and the NIST AI RMF |
+
+Run the locked-down version (needs a key): python3 -m secure.cli brief --user adjuster_pat --claim claim-01 --out results/secure_run
+
+Check the log: python3 -m secure.cli verify
+
 ## Limits
 
 - The claim files are short (about 80 to 100 words a page) and only 18 to 21 pages. Real files are far longer and messier, with scans and handwriting. The tool sends the whole file in one request, so a file that is too long for the model would need to be split up. I have not built that.
@@ -113,6 +131,11 @@ cb/score.py                       the rule-based scorer and the guard checks
 cb/llm_grade.py                   the optional model grader, shown with evidence
 cb/score_cli.py                   score one briefing from the command line
 run_all.py                        runs everything on all claims
+secure/                           the locked-down version (redaction, access, audit log, guards)
+config/assignments.json           fictional users and who is assigned to which claim
+claims_attack/                    fictional files with tricks planted in them
+run_attacks.py                    runs the attack files through a real model and classifies the outcome
+docs/stages/                      one write-up per stage, plus the compliance checklist
 tests/                            unit tests and the labeled test fixture
 results/                          output (only the labeled fixture demo so far)
 ```
