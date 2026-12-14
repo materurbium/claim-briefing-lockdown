@@ -23,7 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--claims", nargs="*", help="claim folder names, default all")
-    ap.add_argument("--provider", choices=["openai", "anthropic"])
+    ap.add_argument("--provider", choices=["openai", "anthropic", "gemini"])
     ap.add_argument("--model")
     ap.add_argument("--llm-grade", action="store_true", help="also ask a model to grade, shown beside the rules")
     ap.add_argument("--out", default=os.path.join(HERE, "results"))

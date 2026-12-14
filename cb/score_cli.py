@@ -25,7 +25,7 @@ def main(argv=None):
     ap.add_argument("--label", default="")
     ap.add_argument("--out", help="folder for score.json and score.md (default: print only)")
     ap.add_argument("--llm-grade", action="store_true")
-    ap.add_argument("--provider", choices=["openai", "anthropic"])
+    ap.add_argument("--provider", choices=["openai", "anthropic", "gemini"])
     ap.add_argument("--model")
     args = ap.parse_args(argv)
     claim = load_claim(args.claim_folder)

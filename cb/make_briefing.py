@@ -79,7 +79,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("claim_folder")
     ap.add_argument("--out", required=True, help="where to write the briefing (.md)")
-    ap.add_argument("--provider", choices=["openai", "anthropic"])
+    ap.add_argument("--provider", choices=["openai", "anthropic", "gemini"])
     ap.add_argument("--model", help="model name (or set BRIEFING_MODEL)")
     args = ap.parse_args(argv)
     try:

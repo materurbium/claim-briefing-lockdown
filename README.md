@@ -59,7 +59,7 @@ python3 -m unittest discover -s tests -t .
 python3 -m cb.score_cli claims/claim-01 path/to/briefing.md --label "my run"
 
 # make one briefing (needs a key)
-export OPENAI_API_KEY=...        # or ANTHROPIC_API_KEY=...
+export OPENAI_API_KEY=...        # or ANTHROPIC_API_KEY=..., or GEMINI_API_KEY=...
 export BRIEFING_MODEL=...        # the model name you want to use
 python3 -m cb.make_briefing claims/claim-01 --out results/briefings/claim-01.md
 
@@ -67,15 +67,17 @@ python3 -m cb.make_briefing claims/claim-01 --out results/briefings/claim-01.md
 python3 run_all.py              # add --llm-grade for the model's second opinion
 ```
 
+Three services are supported: OpenAI, Anthropic and Google Gemini. With Gemini the key is sent in the x-goog-api-key header, not in the web address. If the service says it is rate limited or busy, the program waits and tries again (up to 6 tries). A billing or permission error is not retried.
+
 I did not hard-code a model name because names go out of date. Keys are read from the environment only. They are never written to a file. With no key, `run_all.py` stops with a message and writes nothing.
 
 ## What the results show
 
-**There is no real result yet.** The computer this was built on had no OpenAI or Anthropic key, so the briefing tool has not been run on any claim. I did not write any briefings and call them tool output. There is no `results/briefings/` folder yet, on purpose.
+**There is no real result yet.** The briefing tool has not been run on any claim. At first there was no key. Later a Google Gemini key was tried, but every request came back HTTP 402, "Your prepayment credits are depleted," for all 16 model names I tried. See `results/RUN_STATUS.md`. I did not write any briefings and call them tool output. There is no `results/briefings/` folder yet, on purpose.
 
 What I could do without a key:
 
-- All 54 unit tests pass. They cover the page parser, the dollar and date reader, the briefing parser, the scorer, the guard check, the answer keys (every quoted line really is on the page the key says), and the OpenAI and Anthropic request code using a fake network.
+- All 61 unit tests pass. They cover the page parser, the dollar and date reader, the briefing parser, the scorer, the guard check, the answer keys (every quoted line really is on the page the key says), and the OpenAI, Anthropic and Gemini request code, and the retry logic, using a fake network.
 - I scored one hand-written sample briefing to show the scorer works. It lives in `tests/fixtures/sample_briefing_claim01_TEST_FIXTURE.md` and its output is in `results/fixture_demo/`. **It is a test fixture I wrote by hand to be imperfect. It says nothing about how well a model does.** The scorer found 20 of 24 key facts, 18 with a correct page, and caught the planted problems: one invented dollar figure, one bullet with no page, and a figure cited to the wrong page.
 
 When a key is available, the real numbers will be in `results/summary.md`.
