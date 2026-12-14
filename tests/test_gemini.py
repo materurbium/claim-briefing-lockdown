@@ -76,3 +76,14 @@ class RetryTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SalvageTest(unittest.TestCase):
+    def test_cut_off_array_keeps_complete_objects(self):
+        from cb.llm_grade import extract_json
+        cut = '```json\n[\n {"id": "a", "found": true},\n {"id": "b", "found": false},\n {"id": "c", "quo'
+        self.assertEqual([o["id"] for o in extract_json(cut)], ["a", "b"])
+
+    def test_complete_array_is_unchanged(self):
+        from cb.llm_grade import extract_json
+        self.assertEqual(extract_json('[{"id": "a"}]'), [{"id": "a"}])

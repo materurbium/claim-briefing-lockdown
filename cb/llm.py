@@ -89,7 +89,7 @@ def make_completer(provider=None, model=None, env=None, post=default_post, max_t
         def complete(system, user):
             body = {"systemInstruction": {"parts": [{"text": system}]},
                     "contents": [{"role": "user", "parts": [{"text": user}]}],
-                    "generationConfig": {"maxOutputTokens": max(max_tokens, 8192)}}
+                    "generationConfig": {"maxOutputTokens": max(max_tokens, 32768)}}
             resp = post_with_retries(post, GEMINI_URL % model, {"x-goog-api-key": key}, body)
             candidates = resp.get("candidates") or []
             if not candidates:

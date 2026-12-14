@@ -1,6 +1,6 @@
 # Claim-file briefing (DRAFT)
 
-**Status: DRAFT. AI-assisted.** I built this with an AI assistant helping me write the code and the made-up claim files. The briefing tool itself has **not been run on a real model yet** (see "What the results show").
+**Status: DRAFT. AI-assisted.** I built this with an AI assistant helping me write the code and the made-up claim files. It has now been run on a real model, Google Gemini (see "What the results show").
 
 ## What it is
 
@@ -73,14 +73,21 @@ I did not hard-code a model name because names go out of date. Keys are read fro
 
 ## What the results show
 
-**There is no real result yet.** The briefing tool has not been run on any claim. At first there was no key. Later a Google Gemini key was tried, but every request came back HTTP 402, "Your prepayment credits are depleted," for all 16 model names I tried. See `results/RUN_STATUS.md`. I did not write any briefings and call them tool output. There is no `results/briefings/` folder yet, on purpose.
+Run on Dec 13, 2026 with Google Gemini, model `gemini-3.8-flash`. The same model wrote the briefings and acted as the optional grader, which is a limit because it may be generous to itself.
 
-What I could do without a key:
+Rule-based scores, as the scorer counted them:
 
-- All 61 unit tests pass. They cover the page parser, the dollar and date reader, the briefing parser, the scorer, the guard check, the answer keys (every quoted line really is on the page the key says), and the OpenAI, Anthropic and Gemini request code, and the retry logic, using a fake network.
-- I scored one hand-written sample briefing to show the scorer works. It lives in `tests/fixtures/sample_briefing_claim01_TEST_FIXTURE.md` and its output is in `results/fixture_demo/`. **It is a test fixture I wrote by hand to be imperfect. It says nothing about how well a model does.** The scorer found 20 of 24 key facts, 18 with a correct page, and caught the planted problems: one invented dollar figure, one bullet with no page, and a figure cited to the wrong page.
+| claim | key facts | found | right page | missed |
+|---|---|---|---|---|
+| claim-01 | 24 | 20 | 19 | 4 |
+| claim-02 | 23 | 20 | 20 | 3 |
+| claim-03 | 21 | 18 | 18 | 3 |
+| claim-04 | 22 | 18 | 18 | 4 |
+| all | 90 | 76 | 75 | 14 |
 
-When a key is available, the real numbers will be in `results/summary.md`.
+By hand I checked the 14 misses and the one "wrong page". Four were facts the briefing did contain, split across bullets or cited to another page that also states them, so the scorer was too strict. With those counted, 80 of 90 were found with a right page. Seven were really left out by the model, and three were only raised as questions. No invented figures turned up: the three "hard" flags were the tool adding up numbers itself (it says "my sum") or a bullet with no page reference. No bullet used decision language. Details, and the earlier partial attempts, are in `results/REVIEW.md`.
+
+Briefings are in `results/briefings/`, scores in `results/scores/`, and the table in `results/summary.md`.
 
 ## Limits
 

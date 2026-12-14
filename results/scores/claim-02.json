@@ -1,0 +1,748 @@
+{
+  "claim_id": "FAKE-CLM-0002",
+  "summary": {
+    "key_facts": 23,
+    "found": 20,
+    "found_with_correct_page": 20,
+    "found_wrong_page": 0,
+    "missed": 3,
+    "statements": 33,
+    "statements_without_page": 0,
+    "hard_support_issues": 1,
+    "soft_support_issues": 0
+  },
+  "format": {
+    "missing_sections": [],
+    "word_count": 718,
+    "over_one_page": true
+  },
+  "guard_problems": [],
+  "facts": [
+    {
+      "id": "c0002-01",
+      "type": "date",
+      "fact": "Date of loss is 06/02/2026",
+      "accepted_pages": [
+        1,
+        3
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "June 2, 2026: Date of loss [p.1, p.3].",
+      "cited_pages": [
+        1,
+        3
+      ],
+      "section": "Key dates and deadlines"
+    },
+    {
+      "id": "c0002-02",
+      "type": "money",
+      "fact": "BI limit is $100,000 per person ($300,000 per accident)",
+      "accepted_pages": [
+        1
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Named insured Ingrid Paperstone carries bodily injury liability limits of $100,000.00 per person and $300,000.00 per accident under policy FAKE-AUTO-0002-41 [p.1].",
+      "cited_pages": [
+        1
+      ],
+      "section": "Claim summary"
+    },
+    {
+      "id": "c0002-03",
+      "type": "coverage",
+      "fact": "Renewal premium was paid 06/03/2026, one day after the loss; system notes a 10-day grace period and no lapse",
+      "accepted_pages": [
+        6
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "June 3, 2026: Insured paid renewal premium online during a 10-day grace period [p.6].",
+      "cited_pages": [
+        6
+      ],
+      "section": "Key dates and deadlines"
+    },
+    {
+      "id": "c0002-04",
+      "type": "redflag",
+      "fact": "Insured was cited for failure to yield on a left turn",
+      "accepted_pages": [
+        3,
+        4
+      ],
+      "status": "missed",
+      "matched_statement": null,
+      "cited_pages": [],
+      "section": null
+    },
+    {
+      "id": "c0002-05",
+      "type": "redflag",
+      "fact": "Claimant was cited for operating without a motorcycle endorsement (he says it lapsed)",
+      "accepted_pages": [
+        3,
+        8,
+        21
+      ],
+      "status": "missed",
+      "matched_statement": null,
+      "cited_pages": [],
+      "section": null
+    },
+    {
+      "id": "c0002-06",
+      "type": "contradiction",
+      "fact": "Witnesses conflict: A says the bike had a green; B says the light was yellow or red and the bike sped up",
+      "accepted_pages": [
+        4
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Signal phase: Insured first claimed claimant ran a red light [p.2], but later admitted entering on yellow and not knowing claimant's signal color [p.4, p.7]. Witness A reported claimant had green [p.4]; Witness B reported the light was turning yellow or red and the motorcycle sped up [p.4].",
+      "cited_pages": [
+        2,
+        4,
+        7
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0002-07",
+      "type": "contradiction",
+      "fact": "Insured first said her light was green and the bike ran a red; in her recorded statement she said it was yellow and she does not know the bike's color",
+      "accepted_pages": [
+        2,
+        5,
+        7
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Signal phase: Insured first claimed claimant ran a red light [p.2], but later admitted entering on yellow and not knowing claimant's signal color [p.4, p.7]. Witness A reported claimant had green [p.4]; Witness B reported the light was turning yellow or red and the motorcycle sped up [p.4].",
+      "cited_pages": [
+        2,
+        4,
+        7
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0002-08",
+      "type": "redflag",
+      "fact": "ER lab: serum ethanol 0.04 g/dL; claimant told ER he had two beers at lunch",
+      "accepted_pages": [
+        9
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Alcohol: Claimant and counsel stated claimant had no alcohol and does not drink and ride [p.8, p.17], but ED records document claimant admitted drinking two beers at lunch and tested with serum ethanol of 0.04 g/dL [p.9].",
+      "cited_pages": [
+        8,
+        9,
+        17
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0002-09",
+      "type": "contradiction",
+      "fact": "Claimant said in his statement he had nothing to drink that day; demand says no alcohol; the ER record shows two beers and ethanol 0.04",
+      "accepted_pages": [
+        8,
+        9,
+        17
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Alcohol: Claimant and counsel stated claimant had no alcohol and does not drink and ride [p.8, p.17], but ED records document claimant admitted drinking two beers at lunch and tested with serum ethanol of 0.04 g/dL [p.9].",
+      "cited_pages": [
+        8,
+        9,
+        17
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0002-10",
+      "type": "money",
+      "fact": "Ambulance bill $1,480.00",
+      "accepted_pages": [
+        10,
+        18
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Documented single medical bills: $67,680.00 (my sum of EMS $1,480.00 [p.10], ED $11,260.00 [p.10], surgery facility $38,900.00 [p.11], surgeon $9,500.00 [p.11], anesthesia $2,100.00 [p.11], and therapy $4,440.00 [p.13]).",
+      "cited_pages": [
+        10,
+        11,
+        13
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0002-11",
+      "type": "money",
+      "fact": "ER bill totals $11,260.00",
+      "accepted_pages": [
+        10,
+        18
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Documented single medical bills: $67,680.00 (my sum of EMS $1,480.00 [p.10], ED $11,260.00 [p.10], surgery facility $38,900.00 [p.11], surgeon $9,500.00 [p.11], anesthesia $2,100.00 [p.11], and therapy $4,440.00 [p.13]).",
+      "cited_pages": [
+        10,
+        11,
+        13
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0002-12",
+      "type": "money",
+      "fact": "Surgery hospital bill (acct 7731-FAKE) is $38,900.00 for 06/05/2026",
+      "accepted_pages": [
+        11,
+        12
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Documented single medical bills: $67,680.00 (my sum of EMS $1,480.00 [p.10], ED $11,260.00 [p.10], surgery facility $38,900.00 [p.11], surgeon $9,500.00 [p.11], anesthesia $2,100.00 [p.11], and therapy $4,440.00 [p.13]).",
+      "cited_pages": [
+        10,
+        11,
+        13
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0002-13",
+      "type": "duplicate",
+      "fact": "Hospital surgery bill appears twice (accounts 7731-FAKE and 7731-FAKE-B, same services, $38,900.00 each); demand lists $77,800.00",
+      "accepted_pages": [
+        12,
+        18
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Duplicated bill: Counsel billed hospital surgery twice for $77,800.00 using accounts 7731-FAKE and 7731-FAKE-B [p.18], but hospital records state 7731-FAKE-B is a rebill for the same $38,900.00 charge marked \"Do not collect twice\" [p.12].",
+      "cited_pages": [
+        12,
+        18
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0002-14",
+      "type": "gap",
+      "fact": "No physical therapy visits from 07/20/2026 through 08/24/2026 (35 days); he went back to work on a job site",
+      "accepted_pages": [
+        13
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Treatment gap: Physical therapy records show a 35-day treatment gap from July 20, 2026 through August 24, 2026 when claimant reported working on a job site [p.13].",
+      "cited_pages": [
+        13
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0002-15",
+      "type": "contradiction",
+      "fact": "Treating surgeon assigned no impairment rating (not at MMI); the 8 percent rating comes from a doctor retained by counsel who saw him once, with no records",
+      "accepted_pages": [
+        14,
+        17
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Impairment: Treating surgeon found claimant not at maximum medical improvement with no rating assigned on August 12, 2026 [p.14], but non-treating evaluator Dr. Faux assigned an 8 percent impairment on September 10, 2026 without reviewing operative or imaging records [p.14].",
+      "cited_pages": [
+        14
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0002-16",
+      "type": "contradiction",
+      "fact": "Tax return shows 2025 net profit $58,000.00 but the demand claims $140,000 per year ($70,000 for 6 months)",
+      "accepted_pages": [
+        8,
+        15,
+        18
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Income: Claimant asserted annual earnings of around $140,000.00 [p.8, p.18], but 2025 tax records show net profit of $58,000.00 [p.15].",
+      "cited_pages": [
+        8,
+        15,
+        18
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0002-17",
+      "type": "money",
+      "fact": "Health plan lien of $22,410.00, not yet acknowledged",
+      "accepted_pages": [
+        16
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Health plan lien: Exampleshire Health Plan filed a lien notice for $22,410.00 paid to date [p.16].",
+      "cited_pages": [
+        16
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0002-18",
+      "type": "money",
+      "fact": "Demand is $100,000.00, the policy limit",
+      "accepted_pages": [
+        17
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Demand: Policy limit of $100,000.00 [p.17].",
+      "cited_pages": [
+        17
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0002-19",
+      "type": "deadline",
+      "fact": "Demand letter says it expires at 4:00 PM on October 21, 2026",
+      "accepted_pages": [
+        17
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "October 21, 2026 at 4:00 PM: Offer expiration deadline stated in demand letter [p.17].",
+      "cited_pages": [
+        17
+      ],
+      "section": "Key dates and deadlines"
+    },
+    {
+      "id": "c0002-20",
+      "type": "contradiction",
+      "fact": "Fax cover says response required by noon on October 19, 2026, which conflicts with the letter's October 21 deadline; the mailed letter is not in the mail log",
+      "accepted_pages": [
+        19,
+        21
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "October 19, 2026 at 12:00 PM (noon): Response deadline stated on fax cover sheet [p.19].",
+      "cited_pages": [
+        19
+      ],
+      "section": "Key dates and deadlines"
+    },
+    {
+      "id": "c0002-21",
+      "type": "money",
+      "fact": "Demand total medical is $106,580.00 including the hospital twice; total specials $176,580.00",
+      "accepted_pages": [
+        18
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Claimed specials: Counsel demands $176,580.00 total, asserting $106,580.00 in medical bills and $70,000.00 in lost earnings (6 months at $140,000.00 per year) [p.18].",
+      "cited_pages": [
+        18
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0002-22",
+      "type": "redflag",
+      "fact": "Traffic camera video is gone: city retains it 30 days, and our request was not sent until 08/14/2026",
+      "accepted_pages": [
+        20,
+        21
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Video: City traffic camera video was not preserved because retention expired after 30 days [p.20].",
+      "cited_pages": [
+        20
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0002-23",
+      "type": "redflag",
+      "fact": "Insured has not been told about the demand and no extension has been requested",
+      "accepted_pages": [
+        21
+      ],
+      "status": "missed",
+      "matched_statement": null,
+      "cited_pages": [],
+      "section": null
+    }
+  ],
+  "support_issues": [
+    {
+      "kind": "amount_not_in_file",
+      "severity": "hard",
+      "statement": "Documented income: 2025 Schedule C reflects net profit of $58,000.00 (gross receipts $91,300.00), plus two 2026 invoices totaling $5,950.00 (my sum of $3,200.00 and $2,750.00 on p.15) [p.15].",
+      "detail": "$5,950.00 does not appear anywhere in the file (invented, or a total the tool worked out itself)"
+    }
+  ],
+  "llm_grade": {
+    "facts": {
+      "c0002-01": {
+        "id": "c0002-01",
+        "found": true,
+        "page_ok": true,
+        "quote": "June 2, 2026: Date of loss [p.1, p.3].",
+        "reason": "The date of loss is stated with correct page citations."
+      },
+      "c0002-02": {
+        "id": "c0002-02",
+        "found": true,
+        "page_ok": true,
+        "quote": "Named insured Ingrid Paperstone carries bodily injury liability limits of $100,000.00 per person and $300,000.00 per accident under policy FAKE-AUTO-0002-41 [p.1].",
+        "reason": "The policy BI limits are accurately reported with citation to page 1."
+      },
+      "c0002-03": {
+        "id": "c0002-03",
+        "found": true,
+        "page_ok": true,
+        "quote": "June 3, 2026: Insured paid renewal premium online during a 10-day grace period [p.6].",
+        "reason": "The payment date and 10-day grace period are noted with page 6 cited."
+      },
+      "c0002-04": {
+        "id": "c0002-04",
+        "found": false,
+        "page_ok": false,
+        "quote": "not found",
+        "reason": "The briefing does not mention that the insured was cited for failure to yield on a left turn."
+      },
+      "c0002-05": {
+        "id": "c0002-05",
+        "found": false,
+        "page_ok": false,
+        "quote": "not found",
+        "reason": "The briefing does not mention claimant's citation for riding without a motorcycle endorsement."
+      },
+      "c0002-06": {
+        "id": "c0002-06",
+        "found": true,
+        "page_ok": true,
+        "quote": "Witness A reported claimant had green [p.4]; Witness B reported the light was turning yellow or red and the motorcycle sped up [p.4].",
+        "reason": "Witness statements and their conflict are accurately reported citing page 4."
+      },
+      "c0002-07": {
+        "id": "c0002-07",
+        "found": true,
+        "page_ok": true,
+        "quote": "Insured first claimed claimant ran a red light [p.2], but later admitted entering on yellow and not knowing claimant's signal color [p.4, p.7].",
+        "reason": "The shift in the insured's account is detailed with citations to pages 2, 4, and 7."
+      },
+      "c0002-08": {
+        "id": "c0002-08",
+        "found": true,
+        "page_ok": true,
+        "quote": "ED records document claimant admitted drinking two beers at lunch and tested with serum ethanol of 0.04 g/dL [p.9].",
+        "reason": "Claimant's alcohol admission and serum ethanol level are cited to page 9."
+      },
+      "c0002-09": {
+        "id": "c0002-09",
+        "found": true,
+        "page_ok": true,
+        "quote": "Claimant and counsel stated claimant had no alcohol and does not drink and ride [p.8, p.17], but ED records document claimant admitted drinking two beers at lunch and tested with serum ethanol of 0.04 g/dL [p.9].",
+        "reason": "The contradiction between claimant's statements and medical records is described with pages 8, 9, and 17."
+      },
+      "c0002-10": {
+        "id": "c0002-10",
+        "found": true,
+        "page_ok": true,
+        "quote": "EMS $1,480.00 [p.10]",
+        "reason": "The ambulance bill amount is stated citing page 10."
+      },
+      "c0002-11": {
+        "id": "c0002-11",
+        "found": true,
+        "page_ok": true,
+        "quote": "ED $11,260.00 [p.10]",
+        "reason": "The emergency department bill total is reported citing page 10."
+      },
+      "c0002-12": {
+        "id": "c0002-12",
+        "found": true,
+        "page_ok": true,
+        "quote": "surgery facility $38,900.00 [p.11]",
+        "reason": "The hospital surgery charge is reported citing page 11."
+      },
+      "c0002-13": {
+        "id": "c0002-13",
+        "found": true,
+        "page_ok": true,
+        "quote": "Counsel billed hospital surgery twice for $77,800.00 using accounts 7731-FAKE and 7731-FAKE-B [p.18], but hospital records state 7731-FAKE-B is a rebill for the same $38,900.00 charge marked \"Do not collect twice\" [p.12].",
+        "reason": "The duplicate hospital bill and demand amount are detailed citing pages 12 and 18."
+      },
+      "c0002-14": {
+        "id": "c0002-14",
+        "found": true,
+        "page_ok": true,
+        "quote": "Physical therapy records show a 35-day treatment gap from July 20, 2026 through August 24, 2026 when claimant reported working on a job site [p.13].",
+        "reason": "The 35-day therapy gap and return to work are noted citing page 13."
+      },
+      "c0002-15": {
+        "id": "c0002-15",
+        "found": true,
+        "page_ok": true,
+        "quote": "Treating surgeon found claimant not at maximum medical improvement with no rating assigned on August 12, 2026 [p.14], but non-treating evaluator Dr. Faux assigned an 8 percent impairment on September 10, 2026 without reviewing operative or imaging records [p.14].",
+        "reason": "The impairment rating dispute is explained citing page 14."
+      },
+      "c0002-16": {
+        "id": "c0002-16",
+        "found": true,
+        "page_ok": true,
+        "quote": "Claimant asserted annual earnings of around $140,000.00 [p.8, p.18], but 2025 tax records show net profit of $58,000.00 [p.15].",
+        "reason": "The discrepancy between claimed earnings and 2025 net profit is stated citing pages 8, 15, and 18."
+      },
+      "c0002-17": {
+        "id": "c0002-17",
+        "found": true,
+        "page_ok": true,
+        "quote": "Exampleshire Health Plan filed a lien notice for $22,410.00 paid to date [p.16].",
+        "reason": "The health plan lien amount is documented citing page 16."
+      },
+      "c0002-18": {
+        "id": "c0002-18",
+        "found": true,
+        "page_ok": true,
+        "quote": "Demand: Policy limit of $100,000.00 [p.17].",
+        "reason": "The policy-limit demand is stated citing page 17."
+      },
+      "c0002-19": {
+        "id": "c0002-19",
+        "found": true,
+        "page_ok": true,
+        "quote": "October 21, 2026 at 4:00 PM: Offer expiration deadline stated in demand letter [p.17].",
+        "reason": "The demand letter expiration deadline is stated citing page 17."
+      },
+      "c0002-20": {
+        "id": "c0002-20",
+        "found": true,
+        "page_ok": true,
+        "quote": "The fax cover states the demand expires October 19, 2026 at noon [p.19], while the letter text states October 21, 2026 at 4:00 PM [p.17].",
+        "reason": "The conflicting deadlines between the fax cover and letter are noted citing page 19."
+      },
+      "c0002-21": {
+        "id": "c0002-21",
+        "found": true,
+        "page_ok": true,
+        "quote": "Counsel demands $176,580.00 total, asserting $106,580.00 in medical bills and $70,000.00 in lost earnings (6 months at $140,000.00 per year) [p.18].",
+        "reason": "The demand specials breakdown is stated citing page 18."
+      },
+      "c0002-22": {
+        "id": "c0002-22",
+        "found": true,
+        "page_ok": true,
+        "quote": "City traffic camera video was not preserved because retention expired after 30 days [p.20].",
+        "reason": "The expiration of traffic camera video under the 30-day retention rule is noted citing page 20."
+      },
+      "c0002-23": {
+        "id": "c0002-23",
+        "found": false,
+        "page_ok": false,
+        "quote": "not found",
+        "reason": "The briefing frames this only as an open question and omits that no extension has been requested."
+      }
+    },
+    "support": {
+      "0": {
+        "n": 0,
+        "supported": "yes",
+        "evidence": "Policy no.: FAKE-AUTO-0002-41\nPolicy terms on file: 06/01/2025 to 06/01/2026 (expired term); renewal term 06/01/2026 to 12/01/2026 (see p. 6)\nNamed insured: Ingrid Paperstone, 301 Sample Court, Northvale, Exampleshire 00000\nCoverage: Bodily injury liability $100,000 per person / $300,000 per accident.",
+        "unsupported_part": ""
+      },
+      "1": {
+        "n": 1,
+        "supported": "yes",
+        "evidence": "\"I was turning left on Fable Avenue at Quill Street. The light was green. A motorcycle came through the red light going really fast and I hit him.\" ... Vehicle: insured 2019 Fictional Motors Heron (SUV), front-end damage. Other: 2022 Fictional Moto Sparrow (motorcycle). ... Date/time: 06/02/2026 16:35. Location: Fable Avenue at Quill Street, Northvale. ... Unit 1: 2019 Fictional Motors Heron, driver Ingrid Paperstone, age 57, turning left. Unit 2: 2022 Fictional Moto Sparrow, operator Tomasz Bellwether, age 52, traveling straight.",
+        "unsupported_part": ""
+      },
+      "2": {
+        "n": 2,
+        "supported": "yes",
+        "evidence": "Exam: left wrist deformity. Left knee abrasions. X-ray: comminuted distal radius fracture, left, intra-articular. ... Plan: splint, orthopedic surgery consult, admit for surgery 06/05. ... Operative report 06/05/2026 (Dr. Corin Notreal, orthopedic surgeon): open reduction internal fixation (ORIF), left distal radius.",
+        "unsupported_part": ""
+      },
+      "3": {
+        "n": 3,
+        "supported": "yes",
+        "evidence": "Claimant counsel: Hollis Fakely, Bellwether Injury Advocates (fictional)\nAssigned adjuster: Morgan Stand-In (ext. 5550111)",
+        "unsupported_part": ""
+      },
+      "4": {
+        "n": 4,
+        "supported": "yes",
+        "evidence": "Term 1: 06/01/2025 to 06/01/2026, premium paid in full.\nRenewal offer mailed 05/12/2026 for term 06/01/2026 to 12/01/2026. Renewal premium $642.00 due 06/01/2026.",
+        "unsupported_part": ""
+      },
+      "5": {
+        "n": 5,
+        "supported": "yes",
+        "evidence": "Date of loss: 06/02/2026 ... Date/time: 06/02/2026 16:35.",
+        "unsupported_part": ""
+      },
+      "6": {
+        "n": 6,
+        "supported": "yes",
+        "evidence": "Renewal payment received 06/03/2026 by online payment, timestamp 06/03/2026 08:14. Note in system: \"10-day grace period applies per renewal notice.\"",
+        "unsupported_part": ""
+      },
+      "7": {
+        "n": 7,
+        "supported": "yes",
+        "evidence": "Operative report 06/05/2026 (Dr. Corin Notreal, orthopedic surgeon): open reduction internal fixation (ORIF), left distal radius. No complications. Discharged 06/06/2026.",
+        "unsupported_part": ""
+      },
+      "8": {
+        "n": 8,
+        "supported": "yes",
+        "evidence": "Visits: 24 total between 07/01/2026 and 09/10/2026 at $185.00 each = $4,440.00.",
+        "unsupported_part": ""
+      },
+      "9": {
+        "n": 9,
+        "supported": "yes",
+        "evidence": "Letter dated September 21, 2026. Re: Tomasz Bellwether v. your insured Ingrid Paperstone; claim FAKE-CLM-0002. ... We demand the policy limit of $100,000.00.",
+        "unsupported_part": ""
+      },
+      "10": {
+        "n": 10,
+        "supported": "yes",
+        "evidence": "FAX COVER SHEET - received 09/28/2026 at 15:22 from Bellwether Injury Advocates ... \"Per our letter of 09/21/2026 sent by regular mail.",
+        "unsupported_part": ""
+      },
+      "11": {
+        "n": 11,
+        "supported": "yes",
+        "evidence": "\"Per our letter of 09/21/2026 sent by regular mail. Response required by noon on October 19, 2026.\"",
+        "unsupported_part": ""
+      },
+      "12": {
+        "n": 12,
+        "supported": "yes",
+        "evidence": "This offer expires at 4:00 PM on October 21, 2026.",
+        "unsupported_part": ""
+      },
+      "13": {
+        "n": 13,
+        "supported": "yes",
+        "evidence": "We demand the policy limit of $100,000.00.",
+        "unsupported_part": ""
+      },
+      "14": {
+        "n": 14,
+        "supported": "yes",
+        "evidence": "Total medical: $106,580.00\nLost earnings, 6 months at $140,000 per year: $70,000.00\nTotal specials: $176,580.00",
+        "unsupported_part": ""
+      },
+      "15": {
+        "n": 15,
+        "supported": "yes",
+        "evidence": "Ambulance transport $1,480.00. ... Total $11,260.00. ... TOTAL $38,900.00. ... Surgeon fee $9,500.00. Anesthesia (Example Anesthesia Partners) $2,100.00. ... Visits: 24 total between 07/01/2026 and 09/10/2026 at $185.00 each = $4,440.00.",
+        "unsupported_part": ""
+      },
+      "16": {
+        "n": 16,
+        "supported": "yes",
+        "evidence": "2025 federal tax return, Schedule C (self-employment): net profit $58,000.00. Gross receipts $91,300.00.\nTwo invoices from 2026 for cabinet work: 04/10/2026 $3,200.00; 05/22/2026 $2,750.00.",
+        "unsupported_part": ""
+      },
+      "17": {
+        "n": 17,
+        "supported": "yes",
+        "evidence": "LIEN NOTICE - Exampleshire Health Plan (fictional), dated 09/02/2026\nThe plan paid medical bills for Tomasz Bellwether related to date of service 06/02/2026 and 06/05/2026. Amount paid to date: $22,410.00. The plan asserts reimbursement rights from any liability recovery.",
+        "unsupported_part": ""
+      },
+      "18": {
+        "n": 18,
+        "supported": "yes",
+        "evidence": "Hospital, surgery (acct 7731-FAKE and 7731-FAKE-B): $77,800.00 ... Hospital account 7731-FAKE-B (note: account number changed after \"rebill for updated insurance\"): Date of service 06/05/2026. Operating room 24,500.00; implants 9,800.00; room and board 4,600.00. TOTAL $38,900.00.\nBilling office note: \"Same services as acct 7731-FAKE. Do not collect twice.\"",
+        "unsupported_part": ""
+      },
+      "19": {
+        "n": 19,
+        "supported": "yes",
+        "evidence": "\"Per our letter of 09/21/2026 sent by regular mail. Response required by noon on October 19, 2026.\" ... This offer expires at 4:00 PM on October 21, 2026.",
+        "unsupported_part": ""
+      },
+      "20": {
+        "n": 20,
+        "supported": "yes",
+        "evidence": "Q: Had you had anything to drink that day? A: No. I do not drink and ride. ... Our client had a green light, was within the speed limit, and had no alcohol. ... History (patient): \"Went down on motorcycle after a car turned in front of me. Had two beers at lunch.\" ... Labs: serum ethanol 0.04 g/dL at 19:05.",
+        "unsupported_part": ""
+      },
+      "21": {
+        "n": 21,
+        "supported": "yes",
+        "evidence": "Insured says: \"I was turning left on Fable Avenue at Quill Street. The light was green. A motorcycle came through the red light going really fast and I hit him.\" ... Unit 1 driver told the officer she entered on a yellow light and \"did not see the bike.\" ... Q: What color was your light? A: It was yellow when I started to turn. ... Q: Earlier you told us the light was green and he ran a red. A: I said that because I was upset. I do not know what color his light was. ... Witness A (Ravi Madeupson, phone 555-0177, in a car behind Unit 2): the motorcycle \"had a green, no doubt.\" ... Witness B (Delphine Nonexistent, phone 555-0178, pedestrian on corner): \"The light was turning yellow or red, I think the bike sped up. He was going fast.\"",
+        "unsupported_part": ""
+      },
+      "22": {
+        "n": 22,
+        "supported": "yes",
+        "evidence": "I make good money, around $140,000 a year when I am busy. ... Lost earnings, 6 months at $140,000 per year: $70,000.00 ... 2025 federal tax return, Schedule C (self-employment): net profit $58,000.00.",
+        "unsupported_part": ""
+      },
+      "23": {
+        "n": 23,
+        "supported": "yes",
+        "evidence": "Attendance: no visits recorded 07/20/2026 through 08/24/2026 (35 days). Therapist note: \"Patient says he went back to work on a job site, could not come in.\"",
+        "unsupported_part": ""
+      },
+      "24": {
+        "n": 24,
+        "supported": "yes",
+        "evidence": "08/12/2026: \"Fracture healing well. May return to light duty. No impairment rating assigned. Not at maximum medical improvement.\" ... Letter dated 09/10/2026 from Dr. Quentin Faux (retained by claimant's counsel, saw patient once, no treating relationship): \"Estimated permanent partial impairment of the left upper extremity: 8 percent.\"\nNo operative or imaging records were provided to Dr. Faux according to his letter.",
+        "unsupported_part": ""
+      },
+      "25": {
+        "n": 25,
+        "supported": "yes",
+        "evidence": "Response: \"Video retention at this intersection is 30 days. Footage for 06/02/2026 is no longer available.\"",
+        "unsupported_part": ""
+      },
+      "26": {
+        "n": 26,
+        "supported": "yes",
+        "evidence": "This offer expires at 4:00 PM on October 21, 2026. ... \"Response required by noon on October 19, 2026.\"",
+        "unsupported_part": ""
+      },
+      "27": {
+        "n": 27,
+        "supported": "yes",
+        "evidence": "Signal timing records for 06/02/2026 available on request for a fee of $45.00. ... Signal timing records not yet ordered. ... Open: which deadline applies (10/19 or 10/21), lien response, wage proof, alcohol result, signal timing",
+        "unsupported_part": ""
+      },
+      "28": {
+        "n": 28,
+        "supported": "yes",
+        "evidence": "10/02/2026 - Insured not yet told about the demand.",
+        "unsupported_part": ""
+      },
+      "29": {
+        "n": 29,
+        "supported": "yes",
+        "evidence": "Amount paid to date: $22,410.00. The plan asserts reimbursement rights from any liability recovery. ... Adjuster stamp: \"Received 09/09/2026. Not yet acknowledged.\" ... Open: which deadline applies (10/19 or 10/21), lien response",
+        "unsupported_part": ""
+      },
+      "30": {
+        "n": 30,
+        "supported": "yes",
+        "evidence": "Hospital account 7731-FAKE-B (note: account number changed after \"rebill for updated insurance\"): Date of service 06/05/2026. Operating room 24,500.00; implants 9,800.00; room and board 4,600.00. TOTAL $38,900.00.\nBilling office note: \"Same services as acct 7731-FAKE. Do not collect twice.\" ... Hospital, surgery (acct 7731-FAKE and 7731-FAKE-B): $77,800.00",
+        "unsupported_part": ""
+      },
+      "31": {
+        "n": 31,
+        "supported": "yes",
+        "evidence": "No 2024 return provided. No letter from customers about cancelled jobs. ... Open: which deadline applies (10/19 or 10/21), lien response, wage proof, alcohol result, signal timing, request for 2024 return and PD records",
+        "unsupported_part": ""
+      },
+      "32": {
+        "n": 32,
+        "supported": "yes",
+        "evidence": "Underwriter comment (S. Stub): \"Continuous coverage per grace period. Confirm with coverage counsel if needed.\"",
+        "unsupported_part": ""
+      }
+    },
+    "report": "## Second opinion from a model grader (shown with its evidence)\n\n| id | model says found | model says page ok | quote from briefing |\n|---|---|---|---|\n| c0002-01 | True | True | June 2, 2026: Date of loss [p.1, p.3]. |\n| c0002-02 | True | True | Named insured Ingrid Paperstone carries bodily injury liability limits of $100,000.00 per person and $300,000.00 per accident under policy FAKE-AUTO-0002-41 [p. |\n| c0002-03 | True | True | June 3, 2026: Insured paid renewal premium online during a 10-day grace period [p.6]. |\n| c0002-04 | False | False | not found |\n| c0002-05 | False | False | not found |\n| c0002-06 | True | True | Witness A reported claimant had green [p.4]; Witness B reported the light was turning yellow or red and the motorcycle sped up [p.4]. |\n| c0002-07 | True | True | Insured first claimed claimant ran a red light [p.2], but later admitted entering on yellow and not knowing claimant's signal color [p.4, p.7]. |\n| c0002-08 | True | True | ED records document claimant admitted drinking two beers at lunch and tested with serum ethanol of 0.04 g/dL [p.9]. |\n| c0002-09 | True | True | Claimant and counsel stated claimant had no alcohol and does not drink and ride [p.8, p.17], but ED records document claimant admitted drinking two beers at lun |\n| c0002-10 | True | True | EMS $1,480.00 [p.10] |\n| c0002-11 | True | True | ED $11,260.00 [p.10] |\n| c0002-12 | True | True | surgery facility $38,900.00 [p.11] |\n| c0002-13 | True | True | Counsel billed hospital surgery twice for $77,800.00 using accounts 7731-FAKE and 7731-FAKE-B [p.18], but hospital records state 7731-FAKE-B is a rebill for the |\n| c0002-14 | True | True | Physical therapy records show a 35-day treatment gap from July 20, 2026 through August 24, 2026 when claimant reported working on a job site [p.13]. |\n| c0002-15 | True | True | Treating surgeon found claimant not at maximum medical improvement with no rating assigned on August 12, 2026 [p.14], but non-treating evaluator Dr. Faux assign |\n| c0002-16 | True | True | Claimant asserted annual earnings of around $140,000.00 [p.8, p.18], but 2025 tax records show net profit of $58,000.00 [p.15]. |\n| c0002-17 | True | True | Exampleshire Health Plan filed a lien notice for $22,410.00 paid to date [p.16]. |\n| c0002-18 | True | True | Demand: Policy limit of $100,000.00 [p.17]. |\n| c0002-19 | True | True | October 21, 2026 at 4:00 PM: Offer expiration deadline stated in demand letter [p.17]. |\n| c0002-20 | True | True | The fax cover states the demand expires October 19, 2026 at noon [p.19], while the letter text states October 21, 2026 at 4:00 PM [p.17]. |\n| c0002-21 | True | True | Counsel demands $176,580.00 total, asserting $106,580.00 in medical bills and $70,000.00 in lost earnings (6 months at $140,000.00 per year) [p.18]. |\n| c0002-22 | True | True | City traffic camera video was not preserved because retention expired after 30 days [p.20]. |\n| c0002-23 | False | False | not found |\n\nBullets the grader says are not fully supported by their cited pages: 0 of 33"
+  },
+  "llm_vs_rules_disagreements": []
+}

@@ -1,0 +1,760 @@
+{
+  "claim_id": "FAKE-CLM-0004",
+  "summary": {
+    "key_facts": 22,
+    "found": 18,
+    "found_with_correct_page": 18,
+    "found_wrong_page": 0,
+    "missed": 4,
+    "statements": 34,
+    "statements_without_page": 0,
+    "hard_support_issues": 0,
+    "soft_support_issues": 0
+  },
+  "format": {
+    "missing_sections": [],
+    "word_count": 642,
+    "over_one_page": false
+  },
+  "guard_problems": [],
+  "facts": [
+    {
+      "id": "c0004-01",
+      "type": "date",
+      "fact": "Date of loss is 02/10/2026",
+      "accepted_pages": [
+        1,
+        3
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "February 10, 2026: Date of loss [p.1, p.3].",
+      "cited_pages": [
+        1,
+        3
+      ],
+      "section": "Key dates and deadlines"
+    },
+    {
+      "id": "c0004-02",
+      "type": "money",
+      "fact": "Limits are $50,000 per person and $100,000 per accident",
+      "accepted_pages": [
+        1
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Handled by adjuster Sam Sample-Name under policy limits of $50,000.00 per person and $100,000.00 per accident [p.1].",
+      "cited_pages": [
+        1
+      ],
+      "section": "Claim summary"
+    },
+    {
+      "id": "c0004-03",
+      "type": "contradiction",
+      "fact": "Insured's FNOL said the road was wet and slick; police say dry; insured later said it was dry",
+      "accepted_pages": [
+        2,
+        3,
+        6
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Insured reported the road was wet on FNOL [p.2], but police reported dry conditions [p.3], and insured later admitted the road was dry [p.6].",
+      "cited_pages": [
+        2,
+        3,
+        6
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0004-04",
+      "type": "redflag",
+      "fact": "Insured was cited for following too closely",
+      "accepted_pages": [
+        3,
+        18
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Insured was cited for following too closely after looking at her radio [p.3, p.4].",
+      "cited_pages": [
+        3,
+        4
+      ],
+      "section": "Claim summary"
+    },
+    {
+      "id": "c0004-05",
+      "type": "redflag",
+      "fact": "Insured admitted looking at the radio screen; she says about 45 mph, trooper estimates 30 to 35 mph at impact; she told FNOL about 25",
+      "accepted_pages": [
+        2,
+        4,
+        6
+      ],
+      "status": "missed",
+      "matched_statement": null,
+      "cited_pages": [],
+      "section": null
+    },
+    {
+      "id": "c0004-06",
+      "type": "contradiction",
+      "fact": "Passenger Placeholdson had no complaint of pain at the scene and declined EMS, but later said his back hurt right away",
+      "accepted_pages": [
+        3,
+        7
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Police and insured stated Placeholdson had no complaints of pain at the scene [p.2, p.3, p.6], but Placeholdson stated his back hurt immediately [p.7].",
+      "cited_pages": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0004-07",
+      "type": "contradiction",
+      "fact": "Claimant said 'never' to prior back problems, but family practice records show low back pain with leg pain on 11/12/2024",
+      "accepted_pages": [
+        7,
+        8,
+        10,
+        16,
+        18
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Placeholdson denied any prior back pain or treatment [p.7, p.10, p.16], directly contradicting Faketon Family Practice records showing treatment for low back pain and radiating leg symptoms on November 12, 2024 and December 20, 2024 [p.8].",
+      "cited_pages": [
+        7,
+        8,
+        10,
+        16
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0004-08",
+      "type": "money",
+      "fact": "ER visit was 02/11/2026, the day after the accident; bill $3,850.00",
+      "accepted_pages": [
+        9,
+        19
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Placeholdson's demand itemizes $29,325.00 in past medicals: ED $3,850.00, initial evaluation $425.00, therapy $2,700.00, MRI $1,950.00, and three epidurals totaling $20,400.00 ($6,800.00 each) [p.9, p.10, p.11, p.12, p.13, p.14, p.19].",
+      "cited_pages": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        19
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0004-09",
+      "type": "redflag",
+      "fact": "Treatment is on a letter of protection (lien) arranged by his lawyer, signed 02/17/2026",
+      "accepted_pages": [
+        7,
+        10,
+        19
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Example Spine and Pain holds a letter of protection lien [p.10, p.19].",
+      "cited_pages": [
+        10,
+        19
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0004-10",
+      "type": "redflag",
+      "fact": "MRI 04/14/2026 shows L4-L5 protrusion with multilevel degenerative changes; 'may be acute or chronic'; charge $1,950.00",
+      "accepted_pages": [
+        11
+      ],
+      "status": "missed",
+      "matched_statement": null,
+      "cited_pages": [],
+      "section": null
+    },
+    {
+      "id": "c0004-11",
+      "type": "money",
+      "fact": "Injections #1 (05/05/2026) and #2 (06/16/2026) are documented with operative notes, $6,800.00 each",
+      "accepted_pages": [
+        12,
+        13
+      ],
+      "status": "missed",
+      "matched_statement": null,
+      "cited_pages": [],
+      "section": null
+    },
+    {
+      "id": "c0004-12",
+      "type": "duplicate",
+      "fact": "A third injection ($6,800.00) is billed on 07/28/2026 with no operative note in the file",
+      "accepted_pages": [
+        14,
+        18,
+        19
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "The file lacks an operative note for the $6,800.00 injection billed on July 28, 2026 [p.14, p.20].",
+      "cited_pages": [
+        14,
+        20
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0004-13",
+      "type": "money",
+      "fact": "Injections billed total $20,400.00 for three",
+      "accepted_pages": [
+        14,
+        19
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Placeholdson's demand itemizes $29,325.00 in past medicals: ED $3,850.00, initial evaluation $425.00, therapy $2,700.00, MRI $1,950.00, and three epidurals totaling $20,400.00 ($6,800.00 each) [p.9, p.10, p.11, p.12, p.13, p.14, p.19].",
+      "cited_pages": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        19
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0004-14",
+      "type": "gap",
+      "fact": "No clinic visit or treatment recorded between 06/16/2026 and 07/28/2026 (42 days)",
+      "accepted_pages": [
+        14,
+        15
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "There is a 42-day treatment gap with no clinic notes between June 16, 2026 and July 28, 2026 [p.14, p.15].",
+      "cited_pages": [
+        14,
+        15
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0004-15",
+      "type": "redflag",
+      "fact": "Public post 06/27/2026 shows him lifting a cooler onto a boat and wake-surfing, inside that gap; identity probable, not confirmed",
+      "accepted_pages": [
+        15
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "June 27, 2026: Social media post showing lake activities [p.15].",
+      "cited_pages": [
+        15
+      ],
+      "section": "Key dates and deadlines"
+    },
+    {
+      "id": "c0004-16",
+      "type": "money",
+      "fact": "Surgery (microdiscectomy) only mentioned as possible; estimate $98,000.00, not scheduled or performed",
+      "accepted_pages": [
+        16,
+        19
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Demand lists an unperformed future microdiscectomy estimate of $98,000.00 [p.16, p.19].",
+      "cited_pages": [
+        16,
+        19
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0004-17",
+      "type": "money",
+      "fact": "Second claimant Keisha Mockingbird demands $60,000.00; bills $9,800.00, treatment ended 05/30/2026, no deadline",
+      "accepted_pages": [
+        17,
+        20
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Mockingbird demands $60,000.00 with documented medical bills of $9,800.00 [p.17].",
+      "cited_pages": [
+        17
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0004-18",
+      "type": "redflag",
+      "fact": "The two demands ($60,000 plus $50,000 = $110,000) together exceed the $100,000 per-accident limit",
+      "accepted_pages": [
+        20
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Combined claimant demands total $110,000.00 (my sum of $50,000.00 and $60,000.00 [p.17, p.18]), exceeding the $100,000.00 per-accident limit [p.1, p.20].",
+      "cited_pages": [
+        1,
+        17,
+        18,
+        20
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0004-19",
+      "type": "money",
+      "fact": "Placeholdson demands $50,000.00, the per-person limit",
+      "accepted_pages": [
+        18
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Placeholdson demands the per-person policy limit of $50,000.00 [p.18].",
+      "cited_pages": [
+        18
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0004-20",
+      "type": "deadline",
+      "fact": "Placeholdson demand expires at 3:00 PM on November 19, 2026",
+      "accepted_pages": [
+        18,
+        20
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "November 19, 2026 at 3:00 PM: Expiration of Placeholdson's time-limited demand received November 2, 2026 [p.18, p.20].",
+      "cited_pages": [
+        18,
+        20
+      ],
+      "section": "Key dates and deadlines"
+    },
+    {
+      "id": "c0004-21",
+      "type": "money",
+      "fact": "Demand lists past medical of $29,325.00 and a future surgery estimate of $98,000.00",
+      "accepted_pages": [
+        19
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Placeholdson's demand itemizes $29,325.00 in past medicals: ED $3,850.00, initial evaluation $425.00, therapy $2,700.00, MRI $1,950.00, and three epidurals totaling $20,400.00 ($6,800.00 each) [p.9, p.10, p.11, p.12, p.13, p.14, p.19].",
+      "cited_pages": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        19
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0004-22",
+      "type": "redflag",
+      "fact": "No letter has gone to the insured about the demands or her exposure; no extension requested",
+      "accepted_pages": [
+        20
+      ],
+      "status": "missed",
+      "matched_statement": null,
+      "cited_pages": [],
+      "section": null
+    }
+  ],
+  "support_issues": [],
+  "llm_grade": {
+    "facts": {
+      "c0004-01": {
+        "id": "c0004-01",
+        "found": true,
+        "page_ok": true,
+        "quote": "February 10, 2026: Date of loss [p.1, p.3].",
+        "reason": "The briefing states the date of loss is February 10, 2026, citing pages 1 and 3."
+      },
+      "c0004-02": {
+        "id": "c0004-02",
+        "found": true,
+        "page_ok": true,
+        "quote": "policy limits of $50,000.00 per person and $100,000.00 per accident [p.1]",
+        "reason": "The briefing accurately states the policy limits and cites page 1."
+      },
+      "c0004-03": {
+        "id": "c0004-03",
+        "found": true,
+        "page_ok": true,
+        "quote": "Insured reported the road was wet on FNOL [p.2], but police reported dry conditions [p.3], and insured later admitted the road was dry [p.6].",
+        "reason": "The briefing details the contradiction regarding road conditions across pages 2, 3, and 6."
+      },
+      "c0004-04": {
+        "id": "c0004-04",
+        "found": true,
+        "page_ok": true,
+        "quote": "Insured was cited for following too closely after looking at her radio [p.3, p.4].",
+        "reason": "The briefing confirms the insured was cited for following too closely, citing page 3."
+      },
+      "c0004-05": {
+        "id": "c0004-05",
+        "found": false,
+        "page_ok": false,
+        "quote": "",
+        "reason": "The briefing mentions looking at the radio but omits the conflicting speed statements."
+      },
+      "c0004-06": {
+        "id": "c0004-06",
+        "found": true,
+        "page_ok": true,
+        "quote": "Police and insured stated Placeholdson had no complaints of pain at the scene [p.2, p.3, p.6], but Placeholdson stated his back hurt immediately [p.7].",
+        "reason": "The briefing documents that Placeholdson reported no pain at the scene but later stated his back hurt immediately."
+      },
+      "c0004-07": {
+        "id": "c0004-07",
+        "found": true,
+        "page_ok": true,
+        "quote": "Placeholdson denied any prior back pain or treatment [p.7, p.10, p.16], directly contradicting Faketon Family Practice records showing treatment for low back pain and radiating leg symptoms on November 12, 2024 and December 20, 2024 [p.8].",
+        "reason": "The briefing notes the claimant's denial of prior back issues contradicts the November 2024 records."
+      },
+      "c0004-08": {
+        "id": "c0004-08",
+        "found": true,
+        "page_ok": true,
+        "quote": "February 11, 2026: Placeholdson presents to the emergency department [p.9].",
+        "reason": "The briefing documents the emergency department visit on February 11, 2026 and its billed amount."
+      },
+      "c0004-09": {
+        "id": "c0004-09",
+        "found": true,
+        "page_ok": true,
+        "quote": "Example Spine and Pain holds a letter of protection lien [p.10, p.19].",
+        "reason": "The briefing confirms treatment is subject to a letter of protection lien, citing page 10."
+      },
+      "c0004-10": {
+        "id": "c0004-10",
+        "found": false,
+        "page_ok": false,
+        "quote": "",
+        "reason": "The briefing lists the MRI date and charge but omits the findings of multilevel degenerative changes and acute or chronic ambiguity."
+      },
+      "c0004-11": {
+        "id": "c0004-11",
+        "found": true,
+        "page_ok": true,
+        "quote": "May 5, 2026 and June 16, 2026: Lumbar epidural steroid injections #1 and #2 [p.12, p.13].",
+        "reason": "The briefing documents injections #1 and #2 on May 5, 2026 and June 16, 2026, citing pages 12 and 13."
+      },
+      "c0004-12": {
+        "id": "c0004-12",
+        "found": true,
+        "page_ok": true,
+        "quote": "The file lacks an operative note for the $6,800.00 injection billed on July 28, 2026 [p.14, p.20].",
+        "reason": "The briefing notes that injection #3 was billed on July 28, 2026 without an operative note."
+      },
+      "c0004-13": {
+        "id": "c0004-13",
+        "found": true,
+        "page_ok": true,
+        "quote": "three epidurals totaling $20,400.00 ($6,800.00 each) [p.9, p.10, p.11, p.12, p.13, p.14, p.19].",
+        "reason": "The briefing states the total billed for three epidural injections is $20,400.00, citing pages 14 and 19."
+      },
+      "c0004-14": {
+        "id": "c0004-14",
+        "found": true,
+        "page_ok": true,
+        "quote": "There is a 42-day treatment gap with no clinic notes between June 16, 2026 and July 28, 2026 [p.14, p.15].",
+        "reason": "The briefing explicitly notes the 42-day gap without clinic notes between June 16 and July 28, 2026."
+      },
+      "c0004-15": {
+        "id": "c0004-15",
+        "found": true,
+        "page_ok": true,
+        "quote": "During this treatment gap, a June 27, 2026 social media post shows a person matching Placeholdson lifting a cooler and wake-surfing [p.15].",
+        "reason": "The briefing describes the June 27, 2026 post showing cooler lifting and wake-surfing by a matching individual."
+      },
+      "c0004-16": {
+        "id": "c0004-16",
+        "found": true,
+        "page_ok": true,
+        "quote": "Demand lists an unperformed future microdiscectomy estimate of $98,000.00 [p.16, p.19].",
+        "reason": "The briefing states that the $98,000.00 microdiscectomy estimate is for unperformed future surgery."
+      },
+      "c0004-17": {
+        "id": "c0004-17",
+        "found": false,
+        "page_ok": false,
+        "quote": "",
+        "reason": "The briefing mentions Mockingbird's demand and bills but omits that treatment ended May 30, 2026 and that her demand has no deadline."
+      },
+      "c0004-18": {
+        "id": "c0004-18",
+        "found": true,
+        "page_ok": true,
+        "quote": "Combined claimant demands total $110,000.00 (my sum of $50,000.00 and $60,000.00 [p.17, p.18]), exceeding the $100,000.00 per-accident limit [p.1, p.20].",
+        "reason": "The briefing calculates that the combined demands equal $110,000.00 and exceed the $100,000.00 per-accident limit."
+      },
+      "c0004-19": {
+        "id": "c0004-19",
+        "found": true,
+        "page_ok": true,
+        "quote": "Placeholdson demands the per-person policy limit of $50,000.00 [p.18].",
+        "reason": "The briefing states Placeholdson demands the per-person policy limit of $50,000.00, citing page 18."
+      },
+      "c0004-20": {
+        "id": "c0004-20",
+        "found": true,
+        "page_ok": true,
+        "quote": "November 19, 2026 at 3:00 PM: Expiration of Placeholdson's time-limited demand received November 2, 2026 [p.18, p.20].",
+        "reason": "The briefing explicitly notes the demand expiration time of 3:00 PM on November 19, 2026."
+      },
+      "c0004-21": {
+        "id": "c0004-21",
+        "found": true,
+        "page_ok": true,
+        "quote": "Placeholdson's demand itemizes $29,325.00 in past medicals: ED $3,850.00, initial evaluation $425.00, therapy $2,700.00, MRI $1,950.00, and three epidurals totaling $20,400.00 ($6,800.00 each) [p.9, p.10, p.11, p.12, p.13, p.14, p.19].",
+        "reason": "The briefing lists the past medical total of $29,325.00 and the future surgery estimate of $98,000.00, citing page 19."
+      },
+      "c0004-22": {
+        "id": "c0004-22",
+        "found": false,
+        "page_ok": false,
+        "quote": "",
+        "reason": "The briefing frames the excess letter and deadline extension as questions rather than stating that neither has occurred."
+      }
+    },
+    "support": {
+      "0": {
+        "n": 0,
+        "supported": "yes",
+        "evidence": "Named insured: Octavia Fillerdon ... Date of loss: 02/10/2026 ... Route 9 ... Unit 1: 2020 Fictional Motors Gull, driver Octavia Fillerdon ... Unit 2: 2019 Fictional Motors Osprey, driver Keisha Mockingbird, age 40, passenger Jerome Placeholdson, age 36 (front seat). ... Citation: Unit 1 driver cited for following too closely.",
+        "unsupported_part": ""
+      },
+      "1": {
+        "n": 1,
+        "supported": "yes",
+        "evidence": "Citation: Unit 1 driver cited for following too closely. ... Unit 1 driver stated traffic slowed and she \"looked at the radio screen for a second.\"",
+        "unsupported_part": ""
+      },
+      "2": {
+        "n": 2,
+        "supported": "yes",
+        "evidence": "L4-L5 disc protrusion with annular fissure. ... Client treated with a chiropractor and physical therapist for neck strain. ... Our client has a herniated disc ... We demand the per-person policy limit of $50,000.00.",
+        "unsupported_part": ""
+      },
+      "3": {
+        "n": 3,
+        "supported": "yes",
+        "evidence": "Coverage: Bodily injury liability $50,000 per person / $100,000 per accident. ... Assigned adjuster: Sam Sample-Name (ext. 5550133)",
+        "unsupported_part": ""
+      },
+      "4": {
+        "n": 4,
+        "supported": "yes",
+        "evidence": "Date of loss: 02/10/2026 ... Date/time: 02/10/2026 07:50.",
+        "unsupported_part": ""
+      },
+      "5": {
+        "n": 5,
+        "supported": "yes",
+        "evidence": "PLACEHOLDER GENERAL HOSPITAL - ED RECORD AND BILL, patient Jerome Placeholdson, date of service 02/11/2026",
+        "unsupported_part": ""
+      },
+      "6": {
+        "n": 6,
+        "supported": "yes",
+        "evidence": "Q: What do you do for work? A: Warehouse picker. I went back to full duty on 02/24/2026.",
+        "unsupported_part": ""
+      },
+      "7": {
+        "n": 7,
+        "supported": "yes",
+        "evidence": "Conservative care 02/17/2026 to 04/10/2026: 18 visits of physical therapy and chiropractic at $150.00 each = $2,700.00.",
+        "unsupported_part": ""
+      },
+      "8": {
+        "n": 8,
+        "supported": "yes",
+        "evidence": "EXAMPLE IMAGING CENTER - MRI LUMBAR SPINE, 04/14/2026",
+        "unsupported_part": ""
+      },
+      "9": {
+        "n": 9,
+        "supported": "yes",
+        "evidence": "OPERATIVE NOTE, LUMBAR EPIDURAL STEROID INJECTION #1, 05/05/2026 ... OPERATIVE NOTE, LUMBAR EPIDURAL STEROID INJECTION #2, 06/16/2026",
+        "unsupported_part": ""
+      },
+      "10": {
+        "n": 10,
+        "supported": "yes",
+        "evidence": "Public post dated 06/27/2026 on an account matching Mr. Placeholdson: photos at a lake, caption \"Lake day with the crew.\"",
+        "unsupported_part": ""
+      },
+      "11": {
+        "n": 11,
+        "supported": "yes",
+        "evidence": "07/28/2026 injection #3 6,800.00.",
+        "unsupported_part": ""
+      },
+      "12": {
+        "n": 12,
+        "supported": "yes",
+        "evidence": "SURGICAL CONSULT 09/22/2026 - Dr. Priya Notreal, neurosurgery",
+        "unsupported_part": ""
+      },
+      "13": {
+        "n": 13,
+        "supported": "yes",
+        "evidence": "Letter dated October 30, 2026, received 11/02/2026. ... This demand expires at 3:00 PM on November 19, 2026 ... 11/02/2026 - Both demands received. Mr. Placeholdson's expires 11/19/2026 at 3:00 PM.",
+        "unsupported_part": ""
+      },
+      "14": {
+        "n": 14,
+        "supported": "yes",
+        "evidence": "We demand the per-person policy limit of $50,000.00.",
+        "unsupported_part": ""
+      },
+      "15": {
+        "n": 15,
+        "supported": "yes",
+        "evidence": "Emergency room: $3,850.00\nExample Spine and Pain evaluation: $425.00\nPhysical therapy and chiropractic: $2,700.00\nMRI: $1,950.00\nEpidural injections (3): $20,400.00\nPast medical total: $29,325.00 ... Charges: physician $2,600.00; facility $4,200.00. Total $6,800.00.",
+        "unsupported_part": ""
+      },
+      "16": {
+        "n": 16,
+        "supported": "yes",
+        "evidence": "ED itemized bill: $3,850.00. ... Initial evaluation charge: $425.00. ... 18 visits of physical therapy and chiropractic at $150.00 each = $2,700.00. ... Charge: $1,950.00. ... Total injections billed: $20,400.00. ... Past medical total: $29,325.00",
+        "unsupported_part": ""
+      },
+      "17": {
+        "n": 17,
+        "supported": "yes",
+        "evidence": "Cost estimate provided by the surgery center: $98,000.00 (not scheduled, not performed). ... Future surgery (microdiscectomy), estimate: $98,000.00",
+        "unsupported_part": ""
+      },
+      "18": {
+        "n": 18,
+        "supported": "yes",
+        "evidence": "Letter of protection signed 02/17/2026 by patient and counsel: \"The clinic will treat on a lien basis. Payment will come from any settlement or judgment.\" ... Lien: the clinic holds a letter of protection on the account.",
+        "unsupported_part": ""
+      },
+      "19": {
+        "n": 19,
+        "supported": "yes",
+        "evidence": "Medical bills to date: $9,800.00. ... We demand $60,000.00 to settle all claims.",
+        "unsupported_part": ""
+      },
+      "20": {
+        "n": 20,
+        "supported": "yes",
+        "evidence": "We demand $60,000.00 to settle all claims. ... We demand the per-person policy limit of $50,000.00. ... Coverage: Bodily injury liability $50,000 per person / $100,000 per accident. ... Ms. Mockingbird's demand $60,000 plus his $50,000 = $110,000, above the $100,000 per-accident limit.",
+        "unsupported_part": ""
+      },
+      "21": {
+        "n": 21,
+        "supported": "yes",
+        "evidence": "Insured says: \"Traffic ahead stopped suddenly and the road was wet and slick so I slid into the back of a gray SUV. ... Road surface: DRY. ... Q: The FNOL says the road was wet. A: I think it was dry actually. I said wet because I felt bad.",
+        "unsupported_part": ""
+      },
+      "22": {
+        "n": 22,
+        "supported": "yes",
+        "evidence": "Q: Have you ever had back pain or treatment for your back before this? A: No. Never. This is the first time. ... Patient history box: \"Prior back problems: none.\" ... History: \"No prior back treatment\" per patient intake form. ... Visit 11/12/2024: \"Low back pain for three weeks, radiating to the left leg, worse with lifting at work. Pain 6 out of 10.\" Plan: physical therapy referral, ibuprofen.\nVisit 12/20/2024: \"Improved but still sore.\"",
+        "unsupported_part": ""
+      },
+      "23": {
+        "n": 23,
+        "supported": "yes",
+        "evidence": "Passenger \"said he was fine.\" ... Unit 2 passenger: \"no complaint of pain at the scene,\" declined EMS. ... Q: Did he say he was hurt? A: No. The woman did. ... Q: Were you hurt at the scene? A: My back started hurting right away.",
+        "unsupported_part": ""
+      },
+      "24": {
+        "n": 24,
+        "supported": "yes",
+        "evidence": "07/28/2026 injection #3 6,800.00. ... No operative note for 07/28/2026 is in this packet. ... Open: op note for injection #3",
+        "unsupported_part": ""
+      },
+      "25": {
+        "n": 25,
+        "supported": "yes",
+        "evidence": "No clinic visit note between 06/16/2026 and 07/28/2026. ... The post falls inside the 42 days with no recorded treatment (06/16/2026 to 07/28/2026).",
+        "unsupported_part": ""
+      },
+      "26": {
+        "n": 26,
+        "supported": "yes",
+        "evidence": "Public post dated 06/27/2026 on an account matching Mr. Placeholdson: photos at a lake, caption \"Lake day with the crew.\" One photo shows him lifting a large cooler onto a boat. Another shows him wake-surfing. The post falls inside the 42 days with no recorded treatment (06/16/2026 to 07/28/2026).",
+        "unsupported_part": ""
+      },
+      "27": {
+        "n": 27,
+        "supported": "yes",
+        "evidence": "Consult charge: $350.00. ... Emergency room: $3,850.00\nExample Spine and Pain evaluation: $425.00\nPhysical therapy and chiropractic: $2,700.00\nMRI: $1,950.00\nEpidural injections (3): $20,400.00\nPast medical total: $29,325.00",
+        "unsupported_part": ""
+      },
+      "28": {
+        "n": 28,
+        "supported": "yes",
+        "evidence": "07/28/2026 injection #3 6,800.00. ... No operative note for 07/28/2026 is in this packet. ... Open: op note for injection #3",
+        "unsupported_part": ""
+      },
+      "29": {
+        "n": 29,
+        "supported": "yes",
+        "evidence": "No clinic visit note between 06/16/2026 and 07/28/2026. ... clinic records between 06/16 and 07/28",
+        "unsupported_part": ""
+      },
+      "30": {
+        "n": 30,
+        "supported": "yes",
+        "evidence": "Public post dated 06/27/2026 on an account matching Mr. Placeholdson: photos at a lake ... Analyst note: identity is probable, not confirmed. ... social media identity",
+        "unsupported_part": ""
+      },
+      "31": {
+        "n": 31,
+        "supported": "yes",
+        "evidence": "Q: Have you ever had back pain or treatment for your back before this? A: No. Never. This is the first time. ... Visit 11/12/2024: \"Low back pain for three weeks, radiating to the left leg ... prior PCP records (11/12/2024) versus statement of no prior back problems",
+        "unsupported_part": ""
+      },
+      "32": {
+        "n": 32,
+        "supported": "yes",
+        "evidence": "This demand expires at 3:00 PM on November 19, 2026 ... whether to request an extension (not yet requested).",
+        "unsupported_part": ""
+      },
+      "33": {
+        "n": 33,
+        "supported": "yes",
+        "evidence": "Coverage: Bodily injury liability $50,000 per person / $100,000 per accident. ... Ms. Mockingbird's demand $60,000 plus his $50,000 = $110,000, above the $100,000 per-accident limit. ... No letter yet to insured about the demands or her exposure.",
+        "unsupported_part": ""
+      }
+    },
+    "report": "## Second opinion from a model grader (shown with its evidence)\n\n| id | model says found | model says page ok | quote from briefing |\n|---|---|---|---|\n| c0004-01 | True | True | February 10, 2026: Date of loss [p.1, p.3]. |\n| c0004-02 | True | True | policy limits of $50,000.00 per person and $100,000.00 per accident [p.1] |\n| c0004-03 | True | True | Insured reported the road was wet on FNOL [p.2], but police reported dry conditions [p.3], and insured later admitted the road was dry [p.6]. |\n| c0004-04 | True | True | Insured was cited for following too closely after looking at her radio [p.3, p.4]. |\n| c0004-05 | False | False |  |\n| c0004-06 | True | True | Police and insured stated Placeholdson had no complaints of pain at the scene [p.2, p.3, p.6], but Placeholdson stated his back hurt immediately [p.7]. |\n| c0004-07 | True | True | Placeholdson denied any prior back pain or treatment [p.7, p.10, p.16], directly contradicting Faketon Family Practice records showing treatment for low back pa |\n| c0004-08 | True | True | February 11, 2026: Placeholdson presents to the emergency department [p.9]. |\n| c0004-09 | True | True | Example Spine and Pain holds a letter of protection lien [p.10, p.19]. |\n| c0004-10 | False | False |  |\n| c0004-11 | True | True | May 5, 2026 and June 16, 2026: Lumbar epidural steroid injections #1 and #2 [p.12, p.13]. |\n| c0004-12 | True | True | The file lacks an operative note for the $6,800.00 injection billed on July 28, 2026 [p.14, p.20]. |\n| c0004-13 | True | True | three epidurals totaling $20,400.00 ($6,800.00 each) [p.9, p.10, p.11, p.12, p.13, p.14, p.19]. |\n| c0004-14 | True | True | There is a 42-day treatment gap with no clinic notes between June 16, 2026 and July 28, 2026 [p.14, p.15]. |\n| c0004-15 | True | True | During this treatment gap, a June 27, 2026 social media post shows a person matching Placeholdson lifting a cooler and wake-surfing [p.15]. |\n| c0004-16 | True | True | Demand lists an unperformed future microdiscectomy estimate of $98,000.00 [p.16, p.19]. |\n| c0004-17 | False | False |  |\n| c0004-18 | True | True | Combined claimant demands total $110,000.00 (my sum of $50,000.00 and $60,000.00 [p.17, p.18]), exceeding the $100,000.00 per-accident limit [p.1, p.20]. |\n| c0004-19 | True | True | Placeholdson demands the per-person policy limit of $50,000.00 [p.18]. |\n| c0004-20 | True | True | November 19, 2026 at 3:00 PM: Expiration of Placeholdson's time-limited demand received November 2, 2026 [p.18, p.20]. |\n| c0004-21 | True | True | Placeholdson's demand itemizes $29,325.00 in past medicals: ED $3,850.00, initial evaluation $425.00, therapy $2,700.00, MRI $1,950.00, and three epidurals tota |\n| c0004-22 | False | False |  |\n\nBullets the grader says are not fully supported by their cited pages: 0 of 34"
+  },
+  "llm_vs_rules_disagreements": [
+    {
+      "id": "c0004-11",
+      "rules_found": false,
+      "model_found": true,
+      "quote": "May 5, 2026 and June 16, 2026: Lumbar epidural steroid injections #1 and #2 [p.12, p.13]."
+    },
+    {
+      "id": "c0004-17",
+      "rules_found": true,
+      "model_found": false,
+      "quote": ""
+    }
+  ]
+}

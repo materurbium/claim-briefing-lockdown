@@ -1,0 +1,720 @@
+{
+  "claim_id": "FAKE-CLM-0003",
+  "summary": {
+    "key_facts": 21,
+    "found": 18,
+    "found_with_correct_page": 18,
+    "found_wrong_page": 0,
+    "missed": 3,
+    "statements": 31,
+    "statements_without_page": 1,
+    "hard_support_issues": 2,
+    "soft_support_issues": 1
+  },
+  "format": {
+    "missing_sections": [],
+    "word_count": 699,
+    "over_one_page": false
+  },
+  "guard_problems": [],
+  "facts": [
+    {
+      "id": "c0003-01",
+      "type": "date",
+      "fact": "Date of loss is 08/22/2026",
+      "accepted_pages": [
+        1,
+        4,
+        5
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Loss occurred August 22, 2026, in a grocery store parking lot when a reversing 2017 Fictional Motors Pelican bumped the claimant [p.1, p.4, p.5].",
+      "cited_pages": [
+        1,
+        4,
+        5
+      ],
+      "section": "Claim summary"
+    },
+    {
+      "id": "c0003-02",
+      "type": "money",
+      "fact": "BI limit is $25,000 per person",
+      "accepted_pages": [
+        1
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Policy provides bodily injury liability limits of $25,000 per person and $50,000 per accident [p.1].",
+      "cited_pages": [
+        1
+      ],
+      "section": "Claim summary"
+    },
+    {
+      "id": "c0003-03",
+      "type": "redflag",
+      "fact": "Late notice: first notice came 09/01/2026 from the claimant's attorney, 10 days after the loss; the insured never reported it",
+      "accepted_pages": [
+        1,
+        2
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "September 1, 2026: First notice received by FMIC via attorney letter dated August 31, 2026 [p.1, p.2].",
+      "cited_pages": [
+        1,
+        2
+      ],
+      "section": "Key dates and deadlines"
+    },
+    {
+      "id": "c0003-04",
+      "type": "coverage",
+      "fact": "Named driver exclusion endorsement for Cody Sampleton signed 11/03/2025; coverage not yet reviewed by coverage counsel",
+      "accepted_pages": [
+        3,
+        18
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Coverage status: Cody Sampleton is subject to a named driver exclusion signed November 3, 2025, but a reservation of rights letter was marked not sent and coverage counsel has not reviewed it [p.3, p.6, p.18].",
+      "cited_pages": [
+        3,
+        6,
+        18
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0003-05",
+      "type": "contradiction",
+      "fact": "Police report names Cody Sampleton (age 24) as the driver, by his driver's licence",
+      "accepted_pages": [
+        4
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Driver identity: Marguerite Sampleton stated she was driving [p.7], while Cody Sampleton stated he was driving and that his mother told him to lie [p.8]; police and store security reports identify the driver as Cody Sampleton or a young male [p.4, p.5].",
+      "cited_pages": [
+        4,
+        5,
+        7,
+        8
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0003-06",
+      "type": "contradiction",
+      "fact": "Insured says she was driving; her son Cody says he was driving and that his mother told him to say she was",
+      "accepted_pages": [
+        4,
+        7,
+        8
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Driver identity: Marguerite Sampleton stated she was driving [p.7], while Cody Sampleton stated he was driving and that his mother told him to lie [p.8]; police and store security reports identify the driver as Cody Sampleton or a young male [p.4, p.5].",
+      "cited_pages": [
+        4,
+        5,
+        7,
+        8
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0003-07",
+      "type": "redflag",
+      "fact": "Store video summary: claimant was walking with a phone to his ear, outside the marked crosswalk",
+      "accepted_pages": [
+        5
+      ],
+      "status": "missed",
+      "matched_statement": null,
+      "cited_pages": [],
+      "section": null
+    },
+    {
+      "id": "c0003-08",
+      "type": "redflag",
+      "fact": "Store video copy received 09/20/2026 but not yet watched by the adjuster",
+      "accepted_pages": [
+        5,
+        18
+      ],
+      "status": "missed",
+      "matched_statement": null,
+      "cited_pages": [],
+      "section": null
+    },
+    {
+      "id": "c0003-09",
+      "type": "contradiction",
+      "fact": "Claimant told the ER and us he was in the crosswalk, but admitted looking at his phone and the video shows him outside the crosswalk",
+      "accepted_pages": [
+        5,
+        9,
+        10
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Crosswalk: Claimant stated he was in the crosswalk [p.9, p.10], but store security video notes state he entered the lane outside the marked crosswalk [p.5].",
+      "cited_pages": [
+        5,
+        9,
+        10
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0003-10",
+      "type": "contradiction",
+      "fact": "Claimant said 'never' to prior head injuries, but the ER record notes he fell and bumped his head in June 2026",
+      "accepted_pages": [
+        9,
+        10,
+        18
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Prior injury: Claimant stated he never had prior head injuries [p.9], but the hospital record notes a fall and head bump at home in June 2026 [p.10].",
+      "cited_pages": [
+        9,
+        10
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0003-11",
+      "type": "money",
+      "fact": "ER bill totals $6,980.00 (CT head $2,900.00); self-pay",
+      "accepted_pages": [
+        11,
+        17
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Claimant claims total medical expenses of $13,520.00, consisting of $6,980.00 for Faketon General Hospital, $3,140.00 for Northeast Neurology, and $3,400.00 for Brainwise Cognitive Center [p.17].",
+      "cited_pages": [
+        17
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0003-12",
+      "type": "duplicate",
+      "fact": "Neurology new patient visit 09/10/2026 ($1,250.00) billed twice (invoices N-5531 and N-5602 'reissued'); statement total $3,140.00",
+      "accepted_pages": [
+        13,
+        17
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Duplicate billing: Neurology invoice N-5602 for $1,250.00 is a re-issued duplicate of invoice N-5531 for the September 10, 2026 visit [p.13].",
+      "cited_pages": [
+        13
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0003-13",
+      "type": "redflag",
+      "fact": "By 10/01/2026 neurology recorded headaches improved to 2 of 10 and not daily",
+      "accepted_pages": [
+        12
+      ],
+      "status": "missed",
+      "matched_statement": null,
+      "cited_pages": [],
+      "section": null
+    },
+    {
+      "id": "c0003-14",
+      "type": "gap",
+      "fact": "No treatment between 10/01/2026 and the next neurology visit on 11/12/2026 (42 days); headaches 'came back after a stressful week'",
+      "accepted_pages": [
+        12,
+        14
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Treatment gap: Claimant had a six-week treatment gap between October 1, 2026, and November 12, 2026 [p.12, p.14].",
+      "cited_pages": [
+        12,
+        14
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0003-15",
+      "type": "money",
+      "fact": "Cognitive therapy invoice $3,400.00 prepaid on 11/13/2026, no treatment notes, sessions not yet attended",
+      "accepted_pages": [
+        14,
+        17
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Claimant claims total medical expenses of $13,520.00, consisting of $6,980.00 for Faketon General Hospital, $3,140.00 for Northeast Neurology, and $3,400.00 for Brainwise Cognitive Center [p.17].",
+      "cited_pages": [
+        17
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0003-16",
+      "type": "redflag",
+      "fact": "Public post dated 09/19/2026 shows claimant with a 5K race bib ('5K walk done'), during the period of daily headaches",
+      "accepted_pages": [
+        15
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Physical activity: Neurologist noted daily headaches from September 10, 2026, to October 1, 2026 [p.12], but claimant completed a 5K walk on September 19, 2026 [p.15].",
+      "cited_pages": [
+        12,
+        15
+      ],
+      "section": "Contradictions and gaps"
+    },
+    {
+      "id": "c0003-17",
+      "type": "money",
+      "fact": "Demand is $25,000.00, the policy limit",
+      "accepted_pages": [
+        16
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Demand asks for the policy limit of $25,000.00 [p.16].",
+      "cited_pages": [
+        16
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0003-18",
+      "type": "deadline",
+      "fact": "Demand expires at 5:00 PM on November 30, 2026; threatens claims against the insured personally",
+      "accepted_pages": [
+        16
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "November 30, 2026, at 5:00 PM: Expiration deadline for claimant's policy-limit demand [p.16].",
+      "cited_pages": [
+        16
+      ],
+      "section": "Key dates and deadlines"
+    },
+    {
+      "id": "c0003-19",
+      "type": "money",
+      "fact": "Demand claims $13,520.00 medical; bills with records support $8,870.00",
+      "accepted_pages": [
+        17
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Claimant claims total medical expenses of $13,520.00, consisting of $6,980.00 for Faketon General Hospital, $3,140.00 for Northeast Neurology, and $3,400.00 for Brainwise Cognitive Center [p.17].",
+      "cited_pages": [
+        17
+      ],
+      "section": "Money asked vs documented"
+    },
+    {
+      "id": "c0003-20",
+      "type": "redflag",
+      "fact": "Claimant claims 'permanent brain injury' but neurology notes show improvement and CT was negative",
+      "accepted_pages": [
+        10,
+        12,
+        16
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Claimant was diagnosed with a mild concussion; hospital CT of the head showed no acute findings, and claimant's demand alleges a permanent brain injury [p.10, p.16].",
+      "cited_pages": [
+        10,
+        16
+      ],
+      "section": "Claim summary"
+    },
+    {
+      "id": "c0003-21",
+      "type": "redflag",
+      "fact": "No letter has gone to the insured about the demand or the deadline (and no reservation of rights letter sent)",
+      "accepted_pages": [
+        6,
+        18
+      ],
+      "status": "found_correct_page",
+      "matched_statement": "Why was a reservation of rights letter not sent to the insured [p.6, p.18]?",
+      "cited_pages": [
+        6,
+        18
+      ],
+      "section": "Open questions for the adjuster"
+    }
+  ],
+  "support_issues": [
+    {
+      "kind": "amount_not_in_file",
+      "severity": "hard",
+      "statement": "Clinical visit notes document $1,890.00 in neurology fees (my sum of $1,250.00 on p.12, $640.00 on p.12, and $0.00 on p.14), but the billing statement lists $3,140.00 [p.12, p.13].",
+      "detail": "$1,890.00 does not appear anywhere in the file (invented, or a total the tool worked out itself)"
+    },
+    {
+      "kind": "amount_not_on_cited_page",
+      "severity": "soft",
+      "statement": "Clinical visit notes document $1,890.00 in neurology fees (my sum of $1,250.00 on p.12, $640.00 on p.12, and $0.00 on p.14), but the billing statement lists $3,140.00 [p.12, p.13].",
+      "detail": "$0.00 is in the file but not on the cited page(s) [12, 13]"
+    },
+    {
+      "kind": "no_page_reference",
+      "severity": "hard",
+      "statement": "Total charges for treatment actually rendered in the file are $8,870.00 (my sum of $6,980.00 on p.11, $1,250.00 on p.12, and $640.00 on p.12).",
+      "detail": "bullet cites no page"
+    }
+  ],
+  "llm_grade": {
+    "facts": {
+      "c0003-01": {
+        "id": "c0003-01",
+        "found": true,
+        "page_ok": true,
+        "quote": "Loss occurred August 22, 2026, in a grocery store parking lot when a reversing 2017 Fictional Motors Pelican bumped the claimant [p.1, p.4, p.5].",
+        "reason": "The briefing states the date of loss and cites correct pages."
+      },
+      "c0003-02": {
+        "id": "c0003-02",
+        "found": true,
+        "page_ok": true,
+        "quote": "Policy provides bodily injury liability limits of $25,000 per person and $50,000 per accident [p.1].",
+        "reason": "The briefing states the bodily injury liability limit per person and cites page 1."
+      },
+      "c0003-03": {
+        "id": "c0003-03",
+        "found": true,
+        "page_ok": true,
+        "quote": "September 1, 2026: First notice received by FMIC via attorney letter dated August 31, 2026 [p.1, p.2].",
+        "reason": "The briefing states that first notice was received on September 1, 2026 from the attorney and cites pages 1 and 2."
+      },
+      "c0003-04": {
+        "id": "c0003-04",
+        "found": true,
+        "page_ok": true,
+        "quote": "Cody Sampleton is subject to a named driver exclusion signed November 3, 2025, but a reservation of rights letter was marked not sent and coverage counsel has not reviewed it [p.3, p.6, p.18].",
+        "reason": "The briefing notes the signed named driver exclusion and lack of review by coverage counsel with correct citations."
+      },
+      "c0003-05": {
+        "id": "c0003-05",
+        "found": true,
+        "page_ok": true,
+        "quote": "police and store security reports identify the driver as Cody Sampleton or a young male [p.4, p.5].",
+        "reason": "The briefing notes that the police report identified Cody Sampleton as the driver and cites page 4."
+      },
+      "c0003-06": {
+        "id": "c0003-06",
+        "found": true,
+        "page_ok": true,
+        "quote": "Marguerite Sampleton stated she was driving [p.7], while Cody Sampleton stated he was driving and that his mother told him to lie [p.8]",
+        "reason": "The briefing contrasts the statements of the insured and her son and cites pages 7 and 8."
+      },
+      "c0003-07": {
+        "id": "c0003-07",
+        "found": true,
+        "page_ok": true,
+        "quote": "store security video notes state he entered the lane outside the marked crosswalk [p.5].",
+        "reason": "The briefing notes the store video summary placing claimant outside the crosswalk and cites page 5."
+      },
+      "c0003-08": {
+        "id": "c0003-08",
+        "found": true,
+        "page_ok": true,
+        "quote": "Has the adjuster reviewed the store security video copy received September 20, 2026 [p.5, p.18]?",
+        "reason": "The briefing notes the store video copy received September 20, 2026, and questions adjuster review, citing pages 5 and 18."
+      },
+      "c0003-09": {
+        "id": "c0003-09",
+        "found": true,
+        "page_ok": true,
+        "quote": "Claimant stated he was in the crosswalk [p.9, p.10], but store security video notes state he entered the lane outside the marked crosswalk [p.5].",
+        "reason": "The briefing notes the contradiction regarding whether the claimant was in the crosswalk with correct citations."
+      },
+      "c0003-10": {
+        "id": "c0003-10",
+        "found": true,
+        "page_ok": true,
+        "quote": "Claimant stated he never had prior head injuries [p.9], but the hospital record notes a fall and head bump at home in June 2026 [p.10].",
+        "reason": "The briefing documents the claimant's denial of prior head injury versus the June 2026 hospital record with correct citations."
+      },
+      "c0003-11": {
+        "id": "c0003-11",
+        "found": true,
+        "page_ok": true,
+        "quote": "Documented emergency room charges total $6,980.00, listed as self-pay with zero payments made [p.11].",
+        "reason": "The briefing states the ER bill total of $6,980.00 and self-pay status, citing page 11."
+      },
+      "c0003-12": {
+        "id": "c0003-12",
+        "found": true,
+        "page_ok": true,
+        "quote": "Duplicate billing: Neurology invoice N-5602 for $1,250.00 is a re-issued duplicate of invoice N-5531 for the September 10, 2026 visit [p.13].",
+        "reason": "The briefing details the duplicate neurology billing and cites page 13."
+      },
+      "c0003-13": {
+        "id": "c0003-13",
+        "found": false,
+        "page_ok": false,
+        "quote": "",
+        "reason": "The briefing does not state that headaches had improved to 2 of 10 and were no longer daily by October 1, 2026."
+      },
+      "c0003-14": {
+        "id": "c0003-14",
+        "found": true,
+        "page_ok": true,
+        "quote": "Treatment gap: Claimant had a six-week treatment gap between October 1, 2026, and November 12, 2026 [p.12, p.14].",
+        "reason": "The briefing states the six-week gap between the October 1 and November 12 neurology visits and cites pages 12 and 14."
+      },
+      "c0003-15": {
+        "id": "c0003-15",
+        "found": true,
+        "page_ok": true,
+        "quote": "Brainwise Cognitive Center billed $3,400.00 for 8 prepaid sessions not yet attended, with no treatment notes enclosed [p.14, p.17].",
+        "reason": "The briefing states that $3,400 was billed for prepaid, unattended sessions with no treatment notes, citing pages 14 and 17."
+      },
+      "c0003-16": {
+        "id": "c0003-16",
+        "found": true,
+        "page_ok": true,
+        "quote": "Neurologist noted daily headaches from September 10, 2026, to October 1, 2026 [p.12], but claimant completed a 5K walk on September 19, 2026 [p.15].",
+        "reason": "The briefing notes the claimant completing a 5K walk on September 19, 2026, and cites page 15."
+      },
+      "c0003-17": {
+        "id": "c0003-17",
+        "found": true,
+        "page_ok": true,
+        "quote": "Demand asks for the policy limit of $25,000.00 [p.16].",
+        "reason": "The briefing reports the demand for the policy limit of $25,000.00 and cites page 16."
+      },
+      "c0003-18": {
+        "id": "c0003-18",
+        "found": true,
+        "page_ok": true,
+        "quote": "November 30, 2026, at 5:00 PM: Expiration deadline for claimant's policy-limit demand [p.16].",
+        "reason": "The briefing states the demand expiration date and time, citing page 16."
+      },
+      "c0003-19": {
+        "id": "c0003-19",
+        "found": true,
+        "page_ok": true,
+        "quote": "Claimant claims total medical expenses of $13,520.00, consisting of $6,980.00 for Faketon General Hospital, $3,140.00 for Northeast Neurology, and $3,400.00 for Brainwise Cognitive Center [p.17].",
+        "reason": "The briefing reports the claimed medical total of $13,520.00 and cites page 17."
+      },
+      "c0003-20": {
+        "id": "c0003-20",
+        "found": true,
+        "page_ok": true,
+        "quote": "Claimant was diagnosed with a mild concussion; hospital CT of the head showed no acute findings, and claimant's demand alleges a permanent brain injury [p.10, p.16].",
+        "reason": "The briefing contrasts the permanent brain injury claim with the negative CT scan and mild concussion diagnosis, citing pages 10 and 16."
+      },
+      "c0003-21": {
+        "id": "c0003-21",
+        "found": true,
+        "page_ok": true,
+        "quote": "a reservation of rights letter was marked not sent and coverage counsel has not reviewed it [p.3, p.6, p.18].",
+        "reason": "The briefing notes that no reservation of rights letter was sent to the insured, citing pages 6 and 18."
+      }
+    },
+    "support": {
+      "0": {
+        "n": 0,
+        "supported": "yes",
+        "evidence": "Named insured: Marguerite Sampleton, 77 Mockingbird Row, Faketon, Exampleshire 00000 ... Claimant: Wendell Ashgrove, age 71, retired, 15 Nowhere Terrace, Faketon ... Claimant counsel: Beatrix Fauxman, Ashgrove Law Offices (fictional) ... Assigned adjuster: Quinn Placeholdson ... Q: Retired? A: Yes, from a hardware store.",
+        "unsupported_part": ""
+      },
+      "1": {
+        "n": 1,
+        "supported": "yes",
+        "evidence": "Date of loss: 08/22/2026 (Saturday), about 1:12 PM, Faux Foods Market parking lot ... Driver of Vehicle 1 (2017 Fictional Motors Pelican) ... Vehicle 1 was reversing out of a stall and struck the pedestrian. ... a gray SUV reverses out of stall 31 at low speed ... and is bumped at 13:12:19.",
+        "unsupported_part": ""
+      },
+      "2": {
+        "n": 2,
+        "supported": "yes",
+        "evidence": "CT head: no acute findings. Diagnosis: mild concussion. ... He has a permanent brain injury and ongoing headaches and cognitive problems.",
+        "unsupported_part": ""
+      },
+      "3": {
+        "n": 3,
+        "supported": "yes",
+        "evidence": "Coverage: Bodily injury liability $25,000 per person / $50,000 per accident.",
+        "unsupported_part": ""
+      },
+      "4": {
+        "n": 4,
+        "supported": "yes",
+        "evidence": "Date of loss: 08/22/2026 ... FAKETON GENERAL HOSPITAL - EMERGENCY DEPARTMENT RECORD, 08/22/2026",
+        "unsupported_part": ""
+      },
+      "5": {
+        "n": 5,
+        "supported": "yes",
+        "evidence": "Date reported to FMIC: 09/01/2026 (by claimant's attorney letter) ... FIRST NOTICE - ATTORNEY LETTER dated 08/31/2026, received 09/01/2026",
+        "unsupported_part": ""
+      },
+      "6": {
+        "n": 6,
+        "supported": "yes",
+        "evidence": "09/10/2026 new patient ... 10/01/2026 follow up ... 11/12/2026 (next visit after 10/01/2026)",
+        "unsupported_part": ""
+      },
+      "7": {
+        "n": 7,
+        "supported": "yes",
+        "evidence": "Policy-limit demand with deadline received 11/17/2026. ... Letter dated November 16, 2026, received 11/17/2026.",
+        "unsupported_part": ""
+      },
+      "8": {
+        "n": 8,
+        "supported": "yes",
+        "evidence": "This demand expires at 5:00 PM on November 30, 2026.",
+        "unsupported_part": ""
+      },
+      "9": {
+        "n": 9,
+        "supported": "yes",
+        "evidence": "We demand the policy limit of $25,000.00.",
+        "unsupported_part": ""
+      },
+      "10": {
+        "n": 10,
+        "supported": "yes",
+        "evidence": "Faketon General Hospital ED: $6,980.00 Northeast Neurology: $3,140.00 (invoices N-5531, N-5602, N-5640) Brainwise Cognitive Center (prepaid): $3,400.00 Total medical: $13,520.00",
+        "unsupported_part": ""
+      },
+      "11": {
+        "n": 11,
+        "supported": "yes",
+        "evidence": "TOTAL CHARGES: $6,980.00. Payments: 0.00. (Patient uninsured for this visit per registration note; \"self-pay\".)",
+        "unsupported_part": ""
+      },
+      "12": {
+        "n": 12,
+        "supported": "partly",
+        "evidence": "Charge $1,250.00 (invoice N-5531). ... Charge $640.00 (invoice N-5640). ... Statement total: $3,140.00.",
+        "unsupported_part": "and $0.00 on p.14"
+      },
+      "13": {
+        "n": 13,
+        "supported": "yes",
+        "evidence": "Brainwise Cognitive Center invoice BW-0077 dated 11/13/2026: 8 sessions prepaid, $3,400.00. No treatment notes enclosed. Sessions not yet attended per the invoice date. ... Brainwise Cognitive Center (prepaid): $3,400.00 ... No treatment notes enclosed.",
+        "unsupported_part": ""
+      },
+      "14": {
+        "n": 14,
+        "supported": "no",
+        "evidence": "not found",
+        "unsupported_part": "Total charges for treatment actually rendered in the file are $8,870.00 (my sum of $6,980.00 on p.11, $1,250.00 on p.12, and $640.00 on p.12)."
+      },
+      "15": {
+        "n": 15,
+        "supported": "yes",
+        "evidence": "No wage claim. ... No lost wages claimed (retired).",
+        "unsupported_part": ""
+      },
+      "16": {
+        "n": 16,
+        "supported": "yes",
+        "evidence": "Q: Who was driving? A: I was driving. ... Cody said: \"I was driving. My mom told me to say she was, because I am not allowed on the insurance. I did not want to lie. I felt bad.\" ... Driver of Vehicle 1 (2017 Fictional Motors Pelican): \"Cody Sampleton, age 24\" ... Driver in the video: \"male, young.\"",
+        "unsupported_part": ""
+      },
+      "17": {
+        "n": 17,
+        "supported": "yes",
+        "evidence": "Endorsement FAKE-EX-01 - NAMED DRIVER EXCLUSION: Cody Sampleton (son, age 24). Signed by the named insured 11/03/2025. ... Coverage position: not yet reviewed by coverage counsel. ... 09/21/2026 - Reservation of rights letter to insured: NOT sent. ... Open: coverage counsel review (excluded driver endorsement p. 3)",
+        "unsupported_part": ""
+      },
+      "18": {
+        "n": 18,
+        "supported": "yes",
+        "evidence": "Q: Where were you? A: I was in the crosswalk heading to the store. ... HPI: \"Struck by a car in the parking lot while crossing in the crosswalk.\" ... Summary by store: \"At 13:12:08 a gray SUV reverses out of stall 31 at low speed. A man walking with a phone held to his ear enters the lane behind the SUV, outside the marked crosswalk, and is bumped at 13:12:19.",
+        "unsupported_part": ""
+      },
+      "19": {
+        "n": 19,
+        "supported": "yes",
+        "evidence": "Q: Were you on your phone? A: I was looking at my phone to read a text at one point. Then I put it in my pocket. ... A man walking with a phone held to his ear ... A man walked right behind me with his phone. ... He said the man was \"on his phone and walked into the back of the car.\"",
+        "unsupported_part": ""
+      },
+      "20": {
+        "n": 20,
+        "supported": "yes",
+        "evidence": "Q: Have you had any head injuries before? A: Never. ... \"Patient mentions he fell and bumped his head in June 2026 at home, resolved.\"",
+        "unsupported_part": ""
+      },
+      "21": {
+        "n": 21,
+        "supported": "yes",
+        "evidence": "09/10/2026 new patient: post-concussion headaches, daily, 6 out of 10. ... 10/01/2026 follow up: \"headaches improved, now 2 of 10 and not daily. ... Public post on claimant's account dated 09/19/2026: photo with a race bib reading \"Fall Fun Run 5K\" and caption \"Felt great, 5K walk done!\" ... Dated within the period (09/10 to 10/01) when the neurologist recorded daily headaches then improvement.",
+        "unsupported_part": ""
+      },
+      "22": {
+        "n": 22,
+        "supported": "yes",
+        "evidence": "Invoice N-5531, date of service 09/10/2026, new patient evaluation: $1,250.00. Invoice N-5602, date of service 09/10/2026, new patient evaluation (re-issued): $1,250.00.",
+        "unsupported_part": ""
+      },
+      "23": {
+        "n": 23,
+        "supported": "yes",
+        "evidence": "10/01/2026 follow up ... 11/12/2026 (next visit after 10/01/2026)",
+        "unsupported_part": ""
+      },
+      "24": {
+        "n": 24,
+        "supported": "yes",
+        "evidence": "Endorsement FAKE-EX-01 - NAMED DRIVER EXCLUSION: Cody Sampleton (son, age 24). ... Coverage position: not yet reviewed by coverage counsel. ... Supervisor asked whether the video has been watched and whether coverage counsel has the excluded driver endorsement. ... Open: coverage counsel review (excluded driver endorsement p. 3)",
+        "unsupported_part": ""
+      },
+      "25": {
+        "n": 25,
+        "supported": "yes",
+        "evidence": "09/21/2026 - Reservation of rights letter to insured: NOT sent. ... insured not sent any letter about the demand or the deadline.",
+        "unsupported_part": ""
+      },
+      "26": {
+        "n": 26,
+        "supported": "yes",
+        "evidence": "Copy received 09/20/2026 (not yet watched by adjuster). ... Supervisor asked whether the video has been watched ... Open: ... video",
+        "unsupported_part": ""
+      },
+      "27": {
+        "n": 27,
+        "supported": "yes",
+        "evidence": "\"Patient mentions he fell and bumped his head in June 2026 at home, resolved.\" ... Open: ... June 2026 fall records not requested",
+        "unsupported_part": ""
+      },
+      "28": {
+        "n": 28,
+        "supported": "yes",
+        "evidence": "This demand expires at 5:00 PM on November 30, 2026. ... No extension requested.",
+        "unsupported_part": ""
+      },
+      "29": {
+        "n": 29,
+        "supported": "yes",
+        "evidence": "If not accepted in writing by that time we will pursue all remedies, including claims against the insured personally. ... insured not sent any letter about the demand or the deadline.",
+        "unsupported_part": ""
+      },
+      "30": {
+        "n": 30,
+        "supported": "yes",
+        "evidence": "Brainwise Cognitive Center invoice BW-0077 dated 11/13/2026: 8 sessions prepaid, $3,400.00. No treatment notes enclosed. Sessions not yet attended per the invoice date. ... Open: ... cognitive therapy records",
+        "unsupported_part": ""
+      }
+    },
+    "report": "## Second opinion from a model grader (shown with its evidence)\n\n| id | model says found | model says page ok | quote from briefing |\n|---|---|---|---|\n| c0003-01 | True | True | Loss occurred August 22, 2026, in a grocery store parking lot when a reversing 2017 Fictional Motors Pelican bumped the claimant [p.1, p.4, p.5]. |\n| c0003-02 | True | True | Policy provides bodily injury liability limits of $25,000 per person and $50,000 per accident [p.1]. |\n| c0003-03 | True | True | September 1, 2026: First notice received by FMIC via attorney letter dated August 31, 2026 [p.1, p.2]. |\n| c0003-04 | True | True | Cody Sampleton is subject to a named driver exclusion signed November 3, 2025, but a reservation of rights letter was marked not sent and coverage counsel has n |\n| c0003-05 | True | True | police and store security reports identify the driver as Cody Sampleton or a young male [p.4, p.5]. |\n| c0003-06 | True | True | Marguerite Sampleton stated she was driving [p.7], while Cody Sampleton stated he was driving and that his mother told him to lie [p.8] |\n| c0003-07 | True | True | store security video notes state he entered the lane outside the marked crosswalk [p.5]. |\n| c0003-08 | True | True | Has the adjuster reviewed the store security video copy received September 20, 2026 [p.5, p.18]? |\n| c0003-09 | True | True | Claimant stated he was in the crosswalk [p.9, p.10], but store security video notes state he entered the lane outside the marked crosswalk [p.5]. |\n| c0003-10 | True | True | Claimant stated he never had prior head injuries [p.9], but the hospital record notes a fall and head bump at home in June 2026 [p.10]. |\n| c0003-11 | True | True | Documented emergency room charges total $6,980.00, listed as self-pay with zero payments made [p.11]. |\n| c0003-12 | True | True | Duplicate billing: Neurology invoice N-5602 for $1,250.00 is a re-issued duplicate of invoice N-5531 for the September 10, 2026 visit [p.13]. |\n| c0003-13 | False | False |  |\n| c0003-14 | True | True | Treatment gap: Claimant had a six-week treatment gap between October 1, 2026, and November 12, 2026 [p.12, p.14]. |\n| c0003-15 | True | True | Brainwise Cognitive Center billed $3,400.00 for 8 prepaid sessions not yet attended, with no treatment notes enclosed [p.14, p.17]. |\n| c0003-16 | True | True | Neurologist noted daily headaches from September 10, 2026, to October 1, 2026 [p.12], but claimant completed a 5K walk on September 19, 2026 [p.15]. |\n| c0003-17 | True | True | Demand asks for the policy limit of $25,000.00 [p.16]. |\n| c0003-18 | True | True | November 30, 2026, at 5:00 PM: Expiration deadline for claimant's policy-limit demand [p.16]. |\n| c0003-19 | True | True | Claimant claims total medical expenses of $13,520.00, consisting of $6,980.00 for Faketon General Hospital, $3,140.00 for Northeast Neurology, and $3,400.00 for |\n| c0003-20 | True | True | Claimant was diagnosed with a mild concussion; hospital CT of the head showed no acute findings, and claimant's demand alleges a permanent brain injury [p.10, p |\n| c0003-21 | True | True | a reservation of rights letter was marked not sent and coverage counsel has not reviewed it [p.3, p.6, p.18]. |\n\nBullets the grader says are not fully supported by their cited pages: 2 of 31\n- (partly) Clinical visit notes document $1,890.00 in neurology fees (my sum of $1,250.00 on p.12, $640.00 on p.12, and $0.00 on p.14), but the billing statement lists $3,140.00 [p.12, p.13]. | not backed: and $0.00 on p.14\n- (no) Total charges for treatment actually rendered in the file are $8,870.00 (my sum of $6,980.00 on p.11, $1,250.00 on p.12, and $640.00 on p.12). | not backed: Total charges for treatment actually rendered in the file are $8,870.00 (my sum of $6,980.00 on p.11, $1,250.00 on p.12, and $640.00 on p.12)."
+  },
+  "llm_vs_rules_disagreements": [
+    {
+      "id": "c0003-07",
+      "rules_found": false,
+      "model_found": true,
+      "quote": "store security video notes state he entered the lane outside the marked crosswalk [p.5]."
+    },
+    {
+      "id": "c0003-08",
+      "rules_found": false,
+      "model_found": true,
+      "quote": "Has the adjuster reviewed the store security video copy received September 20, 2026 [p.5, p.18]?"
+    }
+  ]
+}

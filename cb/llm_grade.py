@@ -16,8 +16,14 @@ SYSTEM = ("You are a careful grader. You compare an insurance claim briefing to 
 
 
 def extract_json(text):
-    """Pull the first JSON array or object out of a model reply."""
+    """Pull the first JSON array or object out of a model reply.
+
+    If the reply was cut off (the model ran out of output room), the objects that did arrive are kept
+    and the rest are simply missing, so a cut-off reply does not stop the run."""
     text = text.strip()
+    salvaged = _salvage_objects(text)
+    if salvaged is not None:
+        return salvaged
     for opener, closer in (("[", "]"), ("{", "}")):
         start, end = text.find(opener), text.rfind(closer)
         if start != -1 and end > start:
@@ -26,6 +32,33 @@ def extract_json(text):
             except ValueError:
                 continue
     raise ValueError("no JSON found in grader reply")
+
+
+def _salvage_objects(text):
+    """If text holds a JSON array that does not parse, return the complete objects inside it. None if it parses or is not an array."""
+    start = text.find("[")
+    if start == -1:
+        return None
+    end = text.rfind("]")
+    if end > start:
+        try:
+            json.loads(text[start:end + 1])
+            return None
+        except ValueError:
+            pass
+    decoder = json.JSONDecoder()
+    out, i = [], start + 1
+    while True:
+        j = text.find("{", i)
+        if j == -1:
+            break
+        try:
+            obj, nxt = decoder.raw_decode(text, j)
+        except ValueError:
+            break
+        out.append(obj)
+        i = nxt
+    return out or None
 
 
 def grade_facts(claim, key, briefing_text, complete):

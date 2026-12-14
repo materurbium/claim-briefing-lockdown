@@ -1,0 +1,9 @@
+{
+  "claim_id": "claim-01",
+  "pages_in_file": 19,
+  "provider": "gemini",
+  "model": "gemini-3.8-flash",
+  "prompt_sha256": "4a36ef08fa3ed0d02d1bf065f09aed1fa065f7136afd5877ca698cdc260bbd2e",
+  "created_utc": "2026-12-14T02:18:08+00:00",
+  "words": 584
+}
