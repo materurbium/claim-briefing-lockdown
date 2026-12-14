@@ -9,3 +9,4 @@ Each stage names a risk, says what changed, and has a before and after test. Eac
 | 2 | [02-who-can-see-what.md](02-who-can-see-what.md) | People briefing claims that are not theirs |
 | 3 | [03-audit-log.md](03-audit-log.md) | No record, or a record that can be quietly edited |
 | 4 | [04-leak-and-trick-tests.md](04-leak-and-trick-tests.md) | Hidden orders in the file, leaks in the answer |
+| 5 | [05-data-handling.md](05-data-handling.md) | What leaves the machine, and Google's stated terms |
