@@ -41,8 +41,8 @@ That page also lists other things that keep data (Google Search grounding, saved
 
 ## What I could not verify
 
-- **Whether Geoffrey's project counts as a Paid Service.** Prepaid credit was added, but I have not seen the project's billing page. The "no training" promise above is for Paid Services only.
-- **Whether logging is on for his project**, and what the retention is set to. It could be on by default if the project is new enough. Nothing in this tool shares logs with Google.
+- **Whether my project counts as a Paid Service.** Prepaid credit was added, but I have not seen the project's billing page. The "no training" promise above is for Paid Services only.
+- **Whether logging is on for my project**, and what the retention is set to. It could be on by default if the project is new enough. Nothing in this tool shares logs with Google.
 - **How long the misuse-check copy is kept.** The Terms say "a limited period of time" and give no number. The 55 days on the logging page is for project logs, which are a different thing.
 - **Which cache rules apply to the model used here (gemini-3.8-flash).** The zero data retention page describes different caching for different model families. I did not confirm which applies.
 - **Where the data is stored.** The Terms say it may be in any country where Google or its agents have facilities.

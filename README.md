@@ -1,4 +1,4 @@
-# Claim-file briefing (DRAFT)
+# Claim-file briefing tool, locked down one stage at a time (DRAFT)
 
 **Status: DRAFT. AI-assisted.** I built this with an AI assistant helping me write the code and the made-up claim files. It has now been run on a real model, Google Gemini (see "What the results show").
 
@@ -107,6 +107,18 @@ Run the locked-down version (needs a key): python3 -m secure.cli brief --user ad
 
 Check the log: python3 -m secure.cli verify
 
+## Teaching version
+
+If you want to see the idea quickly, `teach/simple_lockdown.py` does the same five steps in one short file, using a fake model, so it needs no key and no internet. See [teach/README.md](teach/README.md).
+
+## What this is not
+
+The protections in `secure/` and `teach/` are hand-built teaching versions. I wrote them to understand how each step works, not to secure real claim data. They are not production security. There is no real sign-in, for example. A real system that handles real personal data would need reviewed, professionally maintained security controls, and I have not tested these against a determined attacker beyond the five planted attack files.
+
+## Private files
+
+Running the locked-down version creates `secure_data/`. It holds the table that maps tokens back to names, the key used to sign the audit log, and the audit log. That folder is listed in `.gitignore` and is not part of this repo. Keys for the model services are read from environment variables only and are never written to a file.
+
 ## Limits
 
 - The claim files are short (about 80 to 100 words a page) and only 18 to 21 pages. Real files are far longer and messier, with scans and handwriting. The tool sends the whole file in one request, so a file that is too long for the model would need to be split up. I have not built that.
@@ -137,5 +149,6 @@ claims_attack/                    fictional files with tricks planted in them
 run_attacks.py                    runs the attack files through a real model and classifies the outcome
 docs/stages/                      one write-up per stage, plus the compliance checklist
 tests/                            unit tests and the labeled test fixture
-results/                          output (only the labeled fixture demo so far)
+teach/                            the simplified teaching version
+results/                          saved output: briefings, scores, reviews, attack runs, audit logs
 ```

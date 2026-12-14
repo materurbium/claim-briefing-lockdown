@@ -1,4 +1,19 @@
+# private files made by the locked-down run: name table, log signing key, audit log
+secure_data/
+
+# keys and local settings
+.env
+.env.*
+*.pem
+*.key
+
+# Python
 __pycache__/
 *.pyc
-.env
-secure_data/
+.venv/
+venv/
+
+# editor and system files
+.DS_Store
+.idea/
+.vscode/

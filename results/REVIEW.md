@@ -1,7 +1,7 @@
 # Review of the real run (DRAFT, AI-assisted)
 
 Model: `gemini-3.8-flash` (Google Gemini), used both to write the briefings and as the optional model grader. Using the same model to grade its own output is a limit: it may be generous to itself.
-Key used: the second key (`gemini_api_key_2`). The first key also worked when I tested it.
+Key used: a Gemini API key, read from the environment.
 
 ## What happened during the run
 
