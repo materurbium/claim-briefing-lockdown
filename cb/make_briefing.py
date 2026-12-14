@@ -49,14 +49,15 @@ FORMAT = """Write the briefing in exactly this markdown format, with these five 
 """
 
 
-def build_prompts(claim):
+def build_prompts(claim, system_extra=""):
+    system = SYSTEM + ("\n\n" + system_extra.strip() if system_extra.strip() else "")
     user = ("Claim folder: %s (%d pages)\n\n%s\n\n---\n\n%s\nBrief this claim file now.\n"
             % (claim.claim_id, claim.page_count, claim.render_for_prompt(), FORMAT))
-    return SYSTEM, user
+    return system, user
 
 
-def generate_briefing(claim, complete):
-    system, user = build_prompts(claim)
+def generate_briefing(claim, complete, system_extra=""):
+    system, user = build_prompts(claim, system_extra)
     raw = complete(system, user)
     body = raw.strip()
     # Drop code fences if the model wrapped the answer.

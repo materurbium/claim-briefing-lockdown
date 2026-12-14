@@ -13,7 +13,7 @@ SECTIONS = [
     "Open questions for the adjuster",
 ]
 BULLET_RE = re.compile(r"^\s*(?:[-*\u2022]|\d+[.)])\s+(.*\S)\s*$")
-PAGE_REF_RE = re.compile(r"\[\s*(pp?\.?[^\]]*)\]", re.I)
+PAGE_REF_RE = re.compile(r"\[\s*(pp?\.?\s*\d[^\]]*)\]", re.I)
 RANGE_RE = re.compile(r"(\d+)\s*[-\u2013]\s*(\d+)")
 NUM_RE = re.compile(r"\d+")
 
