@@ -85,7 +85,7 @@ Rule-based scores, as the scorer counted them:
 | claim-04 | 22 | 18 | 18 | 4 |
 | all | 90 | 76 | 75 | 14 |
 
-By hand I checked the 14 misses and the one "wrong page". Four were facts the briefing did contain, split across bullets or cited to another page that also states them, so the scorer was too strict. With those counted, 80 of 90 were found with a right page. Seven were really left out by the model, and three were only raised as questions. No invented figures turned up: the three "hard" flags were the tool adding up numbers itself (it says "my sum") or a bullet with no page reference. No bullet used decision language. Details, and the earlier partial attempts, are in `results/REVIEW.md`.
+By hand I checked the 14 misses and the one "wrong page". Three of the misses were facts the briefing did contain, split across bullets, and the one "wrong page" was a correct cite to another page that also states the fact, so the scorer was too strict. With those counted, 79 of 90 were found with a right page. Eleven facts were not fully stated: seven were really left out by the model, three were only raised as questions, and one was only partly stated. No invented figures turned up: the three "hard" flags were the tool adding up numbers itself (it says "my sum") or a bullet with no page reference. No bullet used decision language. Details, and the earlier partial attempts, are in `results/REVIEW.md`.
 
 Briefings are in `results/briefings/`, scores in `results/scores/`, and the table in `results/summary.md`.
 

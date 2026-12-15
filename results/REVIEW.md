@@ -47,7 +47,7 @@ Judgment calls, left as misses:
 - claim-03, c0003-08 (video received but not yet watched): only asked as a question, "Has the adjuster reviewed the store security video...".
 - claim-04, c0004-05 (radio, speeds): the briefing says the insured was "cited for following too closely after looking at her radio" but gives no speeds. Partial.
 
-Corrected totals (my judgment, not the rules): found 80 of 90, right page 80 of 90. Real misses: 10, of which 7 are clear and 3 are judgment calls.
+Corrected totals (my judgment, not the rules): found 79 of 90, right page 79 of 90. (Corrected Dec 15, 2026: this said 80 of 90. Of the four items above, c0001-02 was already counted as found by the rules, only on a different page, so only three misses were added: 76 + 3 = 79 found, and 75 + 1 + 3 = 79 right page.) Real misses: 11, of which 7 are clear, 3 were only raised as questions, and 1 (c0004-05) was only partly stated.
 
 ## Support issues (figures the scorer could not find in the file)
 
