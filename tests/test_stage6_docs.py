@@ -1,4 +1,4 @@
-"""Stage 6: the write-ups exist, are marked draft, avoid the things the project promised to avoid, and the checklist covers all ten OWASP items."""
+"""Stage 6: the write-ups exist, say they are AI-assisted, avoid the things the project promised to avoid, and the checklist covers all ten OWASP items."""
 import glob
 import os
 import unittest
@@ -20,10 +20,9 @@ class DocsTest(unittest.TestCase):
                      "04-leak-and-trick-tests.md", "05-data-handling.md", "06-compliance-checklist.md"):
             self.assertIn(want, names)
 
-    def test_every_doc_is_marked_draft_and_ai_assisted(self):
+    def test_every_doc_is_marked_ai_assisted(self):
         for p in DOCS:
             t = text(p)
-            self.assertIn("DRAFT", t, p)
             self.assertIn("AI-assisted", t, p)
 
     def test_no_em_dashes_and_no_company_mentions_in_the_docs(self):

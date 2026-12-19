@@ -1,6 +1,6 @@
 # Stage 1: Hide personal details before they leave the machine
 
-**DRAFT. AI-assisted.** Fictional claims only.
+**AI-assisted.** Fictional claims only.
 
 ## The risk
 

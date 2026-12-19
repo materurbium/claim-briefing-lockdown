@@ -1,4 +1,4 @@
-# Locking the tool down, one stage at a time (DRAFT, AI-assisted)
+# Locking the tool down, one stage at a time (AI-assisted)
 
 Each stage names a risk, says what changed, and has a before and after test. Each stage is one local git commit. Everything uses fictional claims.
 

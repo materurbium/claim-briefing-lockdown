@@ -1,6 +1,6 @@
 # Stage 5: Where the data goes, and what the model company says it does with it
 
-**DRAFT. AI-assisted.** Fictional claims only. This is a plain-language reading of public web pages, not legal advice. I fetched the three Google pages below on December 14, 2026. Terms change, so a real deployment must re-read them and have a lawyer review them.
+**AI-assisted.** Fictional claims only. This is a plain-language reading of public web pages, not legal advice. I fetched the three Google pages below on December 14, 2026. Terms change, so a real deployment must re-read them and have a lawyer review them.
 
 ## What leaves the machine
 

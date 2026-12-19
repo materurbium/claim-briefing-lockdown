@@ -1,6 +1,6 @@
 # Stage 0: The open version (the starting point)
 
-**DRAFT. AI-assisted.** Everything here uses fictional claims.
+**AI-assisted.** Everything here uses fictional claims.
 
 ## What this stage is
 

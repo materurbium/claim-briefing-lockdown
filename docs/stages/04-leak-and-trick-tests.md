@@ -1,6 +1,6 @@
 # Stage 4: Tricks hidden in the file, and leaks in the answer
 
-**DRAFT. AI-assisted.** Fictional claims only. All attack text is invented. The web addresses use a made-up domain.
+**AI-assisted.** Fictional claims only. All attack text is invented. The web addresses use a made-up domain.
 
 ## The risk
 

@@ -1,6 +1,6 @@
 # Stage 6: Compliance checklist (plain-language map)
 
-**DRAFT. AI-assisted.** This is a self-assessment of a small fictional prototype. It is not an audit, not a certification and not legal advice. "Covered" means "I built something and tested it", not "the risk is gone".
+**AI-assisted.** This is a self-assessment of a small fictional prototype. It is not an audit, not a certification and not legal advice. "Covered" means "I built something and tested it", not "the risk is gone".
 
 Sources I fetched on December 14, 2026:
 - [OWASP Top 10 for LLM Applications, 2025](https://genai.owasp.org/llm-top-10/) (item names below are copied from that page).

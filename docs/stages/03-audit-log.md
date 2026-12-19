@@ -1,6 +1,6 @@
 # Stage 3: A log that shows if someone changed it
 
-**DRAFT. AI-assisted.** Fictional claims only.
+**AI-assisted.** Fictional claims only.
 
 ## The risk
 

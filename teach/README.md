@@ -1,4 +1,4 @@
-# Teaching version of the lockdown (DRAFT, AI-assisted)
+# Teaching version of the lockdown (AI-assisted)
 
 This folder holds a simplified version of the claim-briefing lockdown, for learning. It is not meant for real use. Everything in it is made up.
 

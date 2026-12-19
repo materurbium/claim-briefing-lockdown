@@ -1,12 +1,12 @@
-# Review of the real run (DRAFT, AI-assisted)
+# Review of the real run (AI-assisted)
 
 Model: `gemini-3.8-flash` (Google Gemini), used both to write the briefings and as the optional model grader. Using the same model to grade its own output is a limit: it may be generous to itself.
 Key used: a Gemini API key, read from the environment.
 
 ## What happened during the run
 
-- **Attempt 1** (about 9:18 PM ET): `run_all.py --llm-grade` wrote briefings for claim-01 and claim-02, then stopped on claim-01's model grading with "no JSON found in grader reply". Briefings and the claim-01 score from that attempt are kept in `results/attempt1_partial/`.
-- **Attempt 2** (about 9:28 PM ET): I raised the Gemini output limit from 8,192 to 16,384 tokens and reran. This regenerated all four briefings, because `run_all.py` always writes new ones. It scored claim-01 to claim-03 and then stopped on claim-04's model grading, same error. Kept in `results/attempt2_partial/`.
+- **Attempt 1** (about 9:18 PM ET): `run_all.py --llm-grade` wrote briefings for claim-01 and claim-02, then stopped on claim-01's model grading with "no JSON found in grader reply".
+- **Attempt 2** (about 9:28 PM ET): I raised the Gemini output limit from 8,192 to 16,384 tokens and reran. This regenerated all four briefings, because `run_all.py` always writes new ones. It scored claim-01 to claim-03 and then stopped on claim-04's model grading, same error.
 - **Cause:** the grader's reply for claim-04 was cut off (`finishReason: MAX_TOKENS`) after 6 of 22 facts. Gemini 3.8 Flash spends output room on internal "thinking" tokens (about 5,000 in one check), so the answer ran out of room.
 - **Fix (not a prompt change):** raised the Gemini output limit to 32,768 tokens, and made the JSON reader keep the complete objects from a cut-off reply instead of stopping the run. Then I graded the attempt 2 briefings without regenerating them. The briefings in `results/briefings/` are exactly the attempt 2 briefings.
 - The briefing prompt and the answer keys were not changed at any point.

@@ -1,6 +1,6 @@
 # Stage 2: Who can see what
 
-**DRAFT. AI-assisted.** Fictional users and claims only.
+**AI-assisted.** Fictional users and claims only.
 
 ## The risk
 
